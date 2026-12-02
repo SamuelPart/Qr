@@ -3,8 +3,8 @@
   lang="es"
   data-resolution="landscape"
   data-composition-variables='[
-    {"id":"kicker","type":"string","label":"Kicker","default":"PRODUCCIÓN DOCUMENTAL · 60 FPS"},
-    {"id":"headline","type":"string","label":"Título Principal","default":"ESTUDIO HYPERFRAMES 4K"}
+    {"id":"chapter","type":"string","label":"Capítulo","default":"CAPÍTULO 01 · ARQUITECTURA FINANCIERA GLOBAL"},
+    {"id":"headline","type":"string","label":"Titular","default":"EL MAPA INVISIBLE DEL PODER ECONÓMICO"}
   ]'
 >
   <head>
@@ -13,10 +13,13 @@
     <script src="assets/vendor/gsap.min.js"></script>
     <style>
       :root {
-        --ground: #07090e;
-        --ink: #f5f7fa;
+        --ground: #080b11;
+        --panel: #101622;
+        --ink: #f4f6fb;
+        --muted: #8b97ab;
         --accent: #ffd60a;
-        --muted: #8b95a5;
+        --cyan: #38bdf8;
+        --crimson: #f43f5e;
         --font-display: Inter, sans-serif;
       }
       * {
@@ -46,22 +49,104 @@
       id="root"
       data-composition-id="main"
       data-start="0"
-      data-duration="6"
+      data-duration="20"
       data-width="1920"
       data-height="1080"
     >
+      <!-- Escena modular 01 (20s · sincronizada con assets/voiceover/timestamps.json) -->
       <div
         id="intro"
         class="clip"
         data-composition-id="intro"
         data-composition-src="src/scenes/intro.html"
         data-start="0"
-        data-duration="6"
+        data-duration="20"
         data-track-index="0"
         data-track-kind="graphics"
         data-width="1920"
         data-height="1080"
       ></div>
+
+      <!-- Carril 1: Voz en Off Protagonista al 100% -->
+      <audio
+        id="voiceover"
+        class="clip"
+        src="assets/voiceover/narration.mp3"
+        data-start="0"
+        data-duration="19.51"
+        data-track-index="1"
+        data-volume="1"
+      ></audio>
+
+      <!-- Carril 2: Música Ambiental al 12% con Auto-Ducking en pausas reales del narrador -->
+      <audio
+        id="bgm-ambient"
+        class="clip"
+        src="assets/music/ambient_bed.mp3"
+        data-start="0"
+        data-duration="20"
+        data-track-index="2"
+        data-volume="0.12"
+        data-fade-in="0.5"
+        data-fade-out="1.2"
+        data-automation='{"version":1,"lanes":[{"target":"volume","points":[{"t":0,"v":0.16},{"t":0.08,"v":0.09},{"t":3.96,"v":0.09},{"t":4.15,"v":0.18},{"t":4.52,"v":0.18},{"t":4.64,"v":0.09},{"t":12.61,"v":0.09},{"t":12.82,"v":0.18},{"t":13.25,"v":0.18},{"t":13.38,"v":0.09},{"t":19.15,"v":0.09},{"t":19.55,"v":0.16}]}]}'
+      ></audio>
+
+      <!-- Carril 3: Efectos de sonido sutiles (whoosh, pop, click) sincronizados con timestamps.json -->
+      <audio
+        id="sfx-pop-10y"
+        class="clip"
+        src="assets/music/sfx_pop.mp3"
+        data-start="0.646"
+        data-duration="0.14"
+        data-track-index="3"
+        data-volume="0.28"
+      ></audio>
+      <audio
+        id="sfx-whoosh-map"
+        class="clip"
+        src="assets/music/sfx_whoosh.mp3"
+        data-start="1.436"
+        data-duration="0.42"
+        data-track-index="3"
+        data-volume="0.26"
+      ></audio>
+      <audio
+        id="sfx-click-algo"
+        class="clip"
+        src="assets/music/sfx_click.mp3"
+        data-start="7.833"
+        data-duration="0.07"
+        data-track-index="3"
+        data-volume="0.30"
+      ></audio>
+      <audio
+        id="sfx-pop-7b"
+        class="clip"
+        src="assets/music/sfx_pop.mp3"
+        data-start="10.596"
+        data-duration="0.14"
+        data-track-index="3"
+        data-volume="0.30"
+      ></audio>
+      <audio
+        id="sfx-whoosh-3dec"
+        class="clip"
+        src="assets/music/sfx_whoosh.mp3"
+        data-start="14.523"
+        data-duration="0.42"
+        data-track-index="3"
+        data-volume="0.26"
+      ></audio>
+      <audio
+        id="sfx-click-power"
+        class="clip"
+        src="assets/music/sfx_click.mp3"
+        data-start="17.78"
+        data-duration="0.07"
+        data-track-index="3"
+        data-volume="0.30"
+      ></audio>
     </div>
     <script>
       const tl = gsap.timeline({ paused: true });

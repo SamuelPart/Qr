@@ -5,11 +5,14 @@
   "type": "module",
   "description": "Estudio profesional de producción de videos codificados (HyperFrames + GSAP, 1080p/4K a 60fps)",
   "scripts": {
+    "voice": "python3 scripts/generate-voice.py",
+    "sync": "python3 scripts/sync-subtitles.py",
+    "audio": "npm run voice && npm run sync",
     "dev": "hyperframes preview",
     "lint": "hyperframes lint",
     "check": "hyperframes check",
     "doctor": "hyperframes doctor",
-    "render": "hyperframes render --resolution 1080p -f 60 -o output/video_1080p60.mp4",
+    "render": "hyperframes render --resolution 1080p -f 60 -o output/escena_prueba_1080p60.mp4",
     "render:1080p": "hyperframes render --resolution 1080p -f 60 -o output/video_1080p60.mp4",
     "render:4k": "hyperframes render --resolution 4k -f 60 -o output/video_4k60.mp4",
     "render:portrait": "hyperframes render --resolution portrait -f 60 -o output/video_portrait_1080p60.mp4",
@@ -21,6 +24,9 @@
     "url": "git+https://github.com/SamuelPart/Qr.git"
   },
   "dependencies": {
+    "@ffmpeg-installer/ffmpeg": "^1.1.0",
+    "@ffprobe-installer/ffprobe": "^2.1.2",
+    "dotenv": "^17.3.1",
     "gsap": "^3.15.1",
     "hyperframes": "^0.10.7"
   }
