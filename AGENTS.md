@@ -1,116 +1,86 @@
-# HyperFrames Composition Project
+# AGENTS.md — Constitución Permanente del Estudio de Producción Documental (HyperFrames + GSAP)
 
-This folder is a [HyperFrames](https://hyperframes.heygen.com) video: HTML, CSS and seekable
-animations (GSAP by default) that the `hyperframes` CLI previews in the browser and renders to
-MP4.
+Estas instrucciones son **obligatorias y permanentes** para cualquier agente de IA (Claude Code, Cursor, Codex, Arena, etc.) que diseñe, programe, edite o renderice videos dentro de este repositorio.
 
-## Skills — read these first
+---
 
-**Invoke the relevant skill before writing or modifying compositions.** Skills encode framework-specific patterns (e.g., `window.__timelines` registration, `data-*` attribute semantics, shader-compatible CSS rules) that generic web docs don't cover, so compositions written without them break.
+## 1. Estándar Visual Obligatorio (16:9 · 1080p/4K a 60fps)
+- **Formato maestro:** Todos los videos deben diseñarse en formato **horizontal 16:9 (`1920x1080` a `60fps`)**, listos para escalarse limpiamente a **4K (`3840x2160` a `60fps`)** mediante `--resolution 4k -f 60`.
+- **Dirección de arte documental moderna:** Estética inspirada en **Vox**, **Johnny Harris** y **MagnatesMedia**:
+  - Fondos con profundidad editorial (grillas cartográficas sutiles, viñetas suaves, degradados oscuros o papel documental texturizado, nunca colores planos sin intención).
+  - Visualización de datos real: mapas con rutas animadas, gráficos de barras comparativos, líneas de tiempo, tarjetas de evidencia y contadores numéricos dinámicos.
+  - Tipografía cinética de alto contraste respetando estrictamente las cajas seguras (**90% action-safe** y **80% title-safe**).
+- **Regla de movimiento continuo (Regla de los 3 segundos):** **Está estrictamente prohibido dejar pantallas estáticas por más de 3 segundos.** Toda toma debe mantener vida visual constante mediante *camera drift* 2.5D (`scale` / `x` / `y` suaves en GSAP), micro-animaciones de datos, resaltados progresivos, trazado de líneas o transiciones editoriales antes de cumplir 3 segundos.
 
-**Doing anything with HyperFrames?** Start at `/hyperframes`. Make any video by asking for it; the `/hyperframes` skill carries the contract and the references (each kind of film, story, motion, look, sound, review, captions, overlays). Read it first, especially when there's no project context to orient you.
+---
 
-- `/hyperframes` — read first for any request to make, edit, animate or render a video, motion graphic, captions or overlays. Holds the render contract and the work loop.
-- `/hyperframes-cli` — the CLI by job: scaffold, check, look at frames, edit the timeline, preview, render, publish, project history.
-- `/hyperframes-registry` — ready-made blocks and components installed as editable source. Search it before hand-building any named visual.
-- `/media-use` — get or make any media (music, sound effects, images, voiceover, avatar and generated video, transcripts, cutouts, colour grades) and mix placed audio.
-- `/reverse-any-video` — rebuild any video file as an editable HyperFrames project and check it against the original frame by frame (HyperFrames Pro).
-- `/style-sampling` — make a new episode on your topic in one of five proven styles (HyperFrames Pro).
-- `/figma` — bring a Figma design, frame, logo or brand into a video.
-- `/slideshow` — a presentation or pitch deck. Output is a navigable deck, not a rendered MP4.
-- `/remotion-to-hyperframes` — bring existing video code or footage into HyperFrames (Remotion first; also Motion Canvas, Lottie, Three.js, canvas, or renders from other tools) and verify it frame by frame against the original.
+## 2. Lectura Obligatoria de Agent Skills (Antes de Escribir Código)
+Antes de programar o modificar cualquier escena, **es obligatorio leer las skills oficiales instaladas en `.agents/skills/`** (también disponibles en `.claude/skills/`):
+1. `.agents/skills/hyperframes/SKILL.md` — Contrato estricto de renderizado determinista HTML → MP4.
+2. `.agents/skills/hyperframes/references/format.md` y `references/motion.md` — Estructura de escenas `<template>`, curvas GSAP, cortes y *lanes*.
+3. `.agents/skills/hyperframes-registry/SKILL.md` — Componentes y bloques reutilizables antes de programar efectos desde cero.
+4. `.agents/skills/media-use/SKILL.md` y `references/mixing.md` — Mezcla de audio, *auto-ducking* (`data-automation`) y tratamiento de medios.
 
-**Changing how real footage or images look or reveal?** Load `/media-use` and read its `references/media-treatments.md` before editing, even when the request only says dark, flat, boring, retro, private, or “make the reveal cooler.” It governs how footage is treated, never whether media may be used. Use canonical media treatments and seek-safe motion; do not improvise equivalent CSS/SVG filters or overlays.
+### Reglas técnicas inquebrantables de HyperFrames + GSAP:
+- Cada escena construye un único `gsap.timeline({ paused: true })` y lo registra en `window.__timelines["<data-composition-id>"] = tl`.
+- Usar siempre `tl.fromTo(...)` (nunca `tl.from(...)` suelto dentro de sub-composiciones) y animar propiedades de composición GPU (`x`, `y`, `scale`, `scaleX`, `scaleY`, `rotation`, `opacity`), nunca `left`/`top`/`width`/`height`.
+- Prohibido usar `Date.now()`, `Math.random()` sin semilla, `setInterval`/`setTimeout`, `repeat: -1` o peticiones de red externas; todo fotograma debe ser una función determinista del tiempo del timeline (`tl.seek(t)`).
+- Ejecutar siempre `npm run lint` (`npx hyperframes lint`) tras cada edición y corregir cualquier error o advertencia (`0 errors, 0 warnings`).
 
-> **Tailwind v4 projects** (`hyperframes init --tailwind`): see `hyperframes-cli/references/init-and-scaffold.md` (Tailwind).
+---
 
-> Follow the loaded skill’s launcher instructions for every CLI command below.
->
-> **Using a HyperFrames plugin?** Load skills from that installed bundle and follow
-> its `hyperframes/references/plugin-installation.md` execution rules. The person updates
-> the plugin through its plugin manager; the standalone commands below do not apply.
->
-> **Standalone skill missing or stale?** Installing and updating skills is the person's step:
-> tell them which skill is missing or stale, and do not run the install yourself. For the user:
-> `npx hyperframes skills update <name>` installs/refreshes that skill, and bare
-> `npx hyperframes skills update` refreshes the core set plus everything already installed —
-> neither pulls the full set. Newly installed skills load in a new agent session.
+## 3. Sincronización Estricta con Voiceover (`timestamps.json`)
+- Flujo obligatorio al crear o actualizar un guion en `guion.txt`:
+  1. `npm run voice` → Genera `/assets/voiceover/narration.mp3` (ElevenLabs principal o `edge-tts` de respaldo).
+  2. `npm run sync` → Genera `/assets/voiceover/subtitles.srt` y `/assets/voiceover/timestamps.json`.
+- **Prohibido adivinar tiempos a ojo:** Antes de animar cualquier escena, lee `/assets/voiceover/timestamps.json` (`words`, `segments` y el mapa `keywords`).
+- Cada entrada de título cinético, incremento de contador numérico, despliegue de barra estadística, zoom en mapa o tarjeta documental debe dispararse en el **segundo exacto (`start`)** en que el narrador pronuncia la palabra o cifra clave correspondiente (restando el `data-start` de la escena cuando trabajes en tiempos locales de una sub-composición).
 
-## Commands
+---
 
-```bash
-npm run dev          # human-operated foreground preview (blocks until stopped)
-npx hyperframes preview --background  # agent-safe persistent Studio preview
-npx hyperframes preview --status      # verify the persistent preview is listening
-npx hyperframes preview --stop        # stop it when review is finished
-npm run check        # lint + runtime + layout + motion + contrast (one command)
-npx hyperframes snapshot --at 1,3,5  # PNG frames at those seconds, to look at before rendering
-npm run render       # render to MP4
-npm run publish      # publish and get a shareable link
-npx hyperframes lint --verbose  # include info-level findings
-npx hyperframes lint --json     # machine-readable output for CI
-npx hyperframes docs <topic> # reference docs in terminal
-```
+## 4. Diseño Sonoro Profesional y Auto-Ducking
+Toda composición maestra (`index.html`) debe incluir las tres capas de audio documentales:
+1. **Voz en Off Protagonista (100% volumen):**
+   - Montar `/assets/voiceover/narration.mp3` con `id="voiceover"`, `data-volume="1"` (`100%`), en su propio carril (`data-track-index`).
+2. **Música Ambiental de Fondo (12% volumen base + Auto-Ducking):**
+   - Montar la pista musical de `/assets/music/...` con `data-volume="0.12"` (12% base) y aplicar ***auto-ducking*** mediante `data-automation` para reducir sutilmente la música mientras habla el narrador y permitir que respire en las pausas dramáticas:
+     ```html
+     <audio
+       id="bgm"
+       class="clip"
+       src="assets/music/ambient_bed.mp3"
+       data-start="0"
+       data-duration="20"
+       data-track-index="2"
+       data-volume="0.12"
+       data-fade-in="0.6"
+       data-fade-out="1.2"
+       data-automation='{"version":1,"lanes":[{"target":"volume","points":[{"t":0,"v":0.16},{"t":0.1,"v":0.09},{"t":3.96,"v":0.09},{"t":4.15,"v":0.18},{"t":4.55,"v":0.18},{"t":4.65,"v":0.09}]}]}'
+     ></audio>
+     ```
+3. **Efectos de Sonido Sutiles (SFX en cada transición):**
+   - Acompañar cada transición visual, aparición de tarjeta, trazado de mapa o impacto numérico con efectos sutiles desde `/assets/music/` (`sfx_whoosh.mp3`, `sfx_pop.mp3`, `sfx_click.mp3`) a volumen moderado (`data-volume="0.22"` a `0.35`), cada `<audio>` con un `id` único.
 
-> **Agents must use `npx hyperframes preview --background` for Studio handoff.** Do not rely
-> on a shell/tool `run_in_background` wrapper around `npm run dev`: that foreground process
-> remains owned by the invoking session and can disappear while the browser stays open,
-> leaving refreshes at `ERR_CONNECTION_TIMED_OUT`. Verify with `preview --status`. The desktop
-> app can't edit the project while this preview runs, so `npx hyperframes open` stops it first.
-> If you hand the project to the app another way, run `preview --stop` before you do. Otherwise keep it
-> alive through review, and stop it explicitly with `preview --stop` afterward.
+---
 
-> **Back from the desktop app.** Once this project was opened in the HyperFrames desktop app, run `npx hyperframes catch-up` before your next change here: it lists what the person asked Framey in the app and which files changed since.
+## 5. Arquitectura Modular para Videos Largos (8 a 15 Minutos)
+- **División obligatoria en micro-escenas de 20 a 30 segundos:** Nunca programes un documental completo dentro de un único archivo HTML gigante.
+- Divide todo video largo (8 a 15 minutos) en escenas modulares independientes de **20 a 30 segundos** dentro de `/src/scenes/`:
+  - Ejemplo: `/src/scenes/scene-01-hook.html` (`0s–24s`), `/src/scenes/scene-02-mapa.html` (`24s–52s`), `/src/scenes/scene-03-datos.html` (`52s–78s`), etc.
+- **Composición maestra ligera (`index.html`):** `index.html` únicamente declara variables globales, monta secuencialmente los hosts `<div class="clip" data-composition-src="src/scenes/scene-XX.html" ...>` en el mismo `data-track-index` y gestiona las pistas globales de audio (`narration.mp3`, música con *auto-ducking* y SFX). Esto evita saturar la memoria RAM de Chromium/FFmpeg durante renderizados largos en 1080p60 o 4K60.
 
-> **Pinned CLI version.** These scripts pin an exact `hyperframes@X.Y.Z` so this project re-renders identically over time. Weeks later that pin lags fixes shipped since. With standalone skills, run the installed launcher with `--cli-version latest upgrade --project . --check` to see the delta. Repeat without `--check` to rewrite the pins. Plugin workflows keep their bundled CLI.
+---
 
-## Documentation
+## 6. Estructura Oficial de Directorios y Comandos Rápidos
+- `/src/scenes` → Escenas modulares codificadas (`20s–30s` cada una, dentro de `<template>`).
+- `/assets/voiceover` → `narration.mp3`, `subtitles.srt` y `timestamps.json`.
+- `/assets/music` → Música ambiental de fondo y efectos SFX (`whoosh`, `pop`, `click`).
+- `/assets/media` → Imágenes, mapas vectoriales, capturas o clips de apoyo.
+- `/scripts` → `generate-voice.py`, `sync-subtitles.py` y utilidades de automatización.
+- `/output` → Entregables finales renderizados en MP4.
 
-**For quick reference**, use the local CLI docs command (no network required):
-
-```bash
-npx hyperframes docs <topic>
-```
-
-Topics: `data-attributes`, `gsap`, `compositions`, `rendering`, `examples`, `troubleshooting`
-
-**For full documentation**, discover pages via the machine-readable index — do NOT guess URLs:
-
-```
-https://hyperframes.heygen.com/llms.txt
-```
-
-## Project Structure
-
-- `index.html` — main composition (root timeline)
-- `compositions/` — sub-compositions referenced via `data-composition-src`
-- `meta.json` — project metadata (id, name)
-- `transcript.json` — whisper word-level transcript (if generated)
-
-## Linting — ALWAYS RUN AFTER CHANGES
-
-After creating or editing any `.html` composition, **always** run the full check before considering the task complete:
-
-```bash
-npm run check
-```
-
-Fix all errors before presenting the result. Warnings should be reviewed before rendering.
-
-Then look at what you changed: `npx hyperframes snapshot --at <seconds>` (or `--range START,END`, `--composition <id>`) at the moments you edited, and read the frames before you reply. A passing check does not show how it looks.
-
-## Key Rules
-
-1. Every timed element needs `data-start` and a duration. `data-start` is what marks it as timed; `data-track-index` is an optional Studio display lane the render never reads
-2. Give timed visual elements `class="clip"`. The framework keys visibility off `data-start`, not the class, but the shared `.clip` CSS is what gives a scene its full-frame box, and `lint` warns without it
-3. Register one paused root timeline per composition on `window.__timelines`:
-   ```js
-   window.__timelines = window.__timelines || {};
-   window.__timelines["composition-id"] = gsap.timeline({ paused: true });
-   ```
-   Scene timelines manually added to this root must not be paused. A paused
-   child does not advance when the root is seeked. The runtime activates
-   registered composition siblings, not arbitrary nested scene timelines.
-4. A video with sound keeps it on the `<video>` (`data-has-audio="true"`, no `muted`). Use a separate `<audio>` for music, voiceover, replacement audio, J/L cuts, or audio detached in Studio. Silent footage and b-roll: `muted`.
-5. Sub-compositions use `data-composition-src="compositions/file.html"` to reference other HTML files
-6. Only deterministic logic — no `Date.now()`, no `Math.random()`, no network fetches
+### Flujo de comandos estándar:
+1. `npm run voice` → Genera `/assets/voiceover/narration.mp3` desde `guion.txt`.
+2. `npm run sync` → Genera `/assets/voiceover/subtitles.srt` y `/assets/voiceover/timestamps.json`.
+3. `npm run lint` → Verifica el contrato HyperFrames (`0 errors, 0 warnings`).
+4. `npm run render` (o `npm run render:1080p` / `npm run render:4k`) → Renderiza el MP4 final a `60fps` en `/output/`.
