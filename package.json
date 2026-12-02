@@ -1,0 +1,27 @@
+{
+  "name": "qr-video-studio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Estudio profesional de producción de videos codificados (HyperFrames + GSAP, 1080p/4K a 60fps)",
+  "scripts": {
+    "dev": "hyperframes preview",
+    "lint": "hyperframes lint",
+    "check": "hyperframes check",
+    "doctor": "hyperframes doctor",
+    "render": "hyperframes render --resolution 1080p -f 60 -o output/video_1080p60.mp4",
+    "render:1080p": "hyperframes render --resolution 1080p -f 60 -o output/video_1080p60.mp4",
+    "render:4k": "hyperframes render --resolution 4k -f 60 -o output/video_4k60.mp4",
+    "render:portrait": "hyperframes render --resolution portrait -f 60 -o output/video_portrait_1080p60.mp4",
+    "render:portrait-4k": "hyperframes render --resolution portrait-4k -f 60 -o output/video_portrait_4k60.mp4",
+    "env:verify": "python3 scripts/verify_studio.py"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SamuelPart/Qr.git"
+  },
+  "dependencies": {
+    "gsap": "^3.15.1",
+    "hyperframes": "^0.10.7"
+  }
+}
