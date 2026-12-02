@@ -6,3 +6,6 @@ node_modules/
 !.env.example
 /tmp/
 renders/
+runtime/
+.hyperframes/
+assets/voiceover/narration_raw.mp3

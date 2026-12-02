@@ -3,613 +3,668 @@
   "srtFile": "assets/voiceover/subtitles.srt",
   "language": "es",
   "fps": 60,
-  "duration": 19.51,
-  "totalFrames": 1171,
+  "duration": 19.19,
+  "totalFrames": 1151,
   "engine": "acoustic-rms-forced-aligner (48kHz)",
-  "wordCount": 45,
-  "segmentCount": 10,
+  "wordCount": 49,
+  "segmentCount": 11,
   "segments": [
     {
       "index": 1,
-      "text": "En menos de 10 años,",
-      "start": 0.03,
-      "end": 1.287,
-      "duration": 1.257,
-      "frameStart": 2,
-      "frameEnd": 77,
+      "text": "Cada día, el mundo se reescribe.",
+      "start": 0.02,
+      "end": 2.058,
+      "duration": 2.038,
+      "frameStart": 1,
+      "frameEnd": 123,
       "words": [
         {
           "index": 0,
-          "word": "En",
-          "clean": "en",
-          "start": 0.03,
-          "end": 0.155,
-          "duration": 0.125,
-          "frameStart": 2,
-          "frameEnd": 9,
+          "word": "Cada",
+          "clean": "cada",
+          "start": 0.02,
+          "end": 0.324,
+          "duration": 0.304,
+          "frameStart": 1,
+          "frameEnd": 19,
           "confidence": 0.92
         },
         {
           "index": 1,
-          "word": "menos",
-          "clean": "menos",
-          "start": 0.167,
-          "end": 0.497,
-          "duration": 0.33,
-          "frameStart": 10,
-          "frameEnd": 30,
-          "confidence": 0.92
-        },
-        {
-          "index": 2,
-          "word": "de",
-          "clean": "de",
-          "start": 0.509,
-          "end": 0.634,
-          "duration": 0.125,
-          "frameStart": 31,
+          "word": "día,",
+          "clean": "dia",
+          "start": 0.336,
+          "end": 0.636,
+          "duration": 0.3,
+          "frameStart": 20,
           "frameEnd": 38,
           "confidence": 0.92
         },
         {
-          "index": 3,
-          "word": "10",
-          "clean": "10",
-          "start": 0.646,
-          "end": 0.949,
-          "duration": 0.303,
+          "index": 2,
+          "word": "el",
+          "clean": "el",
+          "start": 0.648,
+          "end": 0.794,
+          "duration": 0.146,
           "frameStart": 39,
-          "frameEnd": 57,
+          "frameEnd": 48,
+          "confidence": 0.92
+        },
+        {
+          "index": 3,
+          "word": "mundo",
+          "clean": "mundo",
+          "start": 0.806,
+          "end": 1.189,
+          "duration": 0.383,
+          "frameStart": 48,
+          "frameEnd": 71,
           "confidence": 0.92
         },
         {
           "index": 4,
-          "word": "años,",
-          "clean": "anos",
-          "start": 0.961,
-          "end": 1.287,
-          "duration": 0.326,
-          "frameStart": 58,
-          "frameEnd": 77,
+          "word": "se",
+          "clean": "se",
+          "start": 1.201,
+          "end": 1.347,
+          "duration": 0.146,
+          "frameStart": 72,
+          "frameEnd": 81,
+          "confidence": 0.92
+        },
+        {
+          "index": 5,
+          "word": "reescribe.",
+          "clean": "reescribe",
+          "start": 1.359,
+          "end": 2.058,
+          "duration": 0.699,
+          "frameStart": 82,
+          "frameEnd": 123,
           "confidence": 0.92
         }
       ]
     },
     {
       "index": 2,
-      "text": "el mapa financiero global cambió para",
-      "start": 1.299,
-      "end": 3.479,
-      "duration": 2.18,
-      "frameStart": 78,
-      "frameEnd": 209,
+      "text": "Lo que ocurre en la actualidad",
+      "start": 2.63,
+      "end": 4.302,
+      "duration": 1.672,
+      "frameStart": 158,
+      "frameEnd": 258,
       "words": [
         {
-          "index": 5,
-          "word": "el",
-          "clean": "el",
-          "start": 1.299,
-          "end": 1.424,
-          "duration": 0.125,
-          "frameStart": 78,
-          "frameEnd": 85,
-          "confidence": 0.92
-        },
-        {
           "index": 6,
-          "word": "mapa",
-          "clean": "mapa",
-          "start": 1.436,
-          "end": 1.698,
-          "duration": 0.262,
-          "frameStart": 86,
-          "frameEnd": 102,
+          "word": "Lo",
+          "clean": "lo",
+          "start": 2.63,
+          "end": 2.753,
+          "duration": 0.123,
+          "frameStart": 158,
+          "frameEnd": 165,
           "confidence": 0.92
         },
         {
           "index": 7,
-          "word": "financiero",
-          "clean": "financiero",
-          "start": 1.71,
-          "end": 2.383,
-          "duration": 0.673,
-          "frameStart": 103,
-          "frameEnd": 143,
+          "word": "que",
+          "clean": "que",
+          "start": 2.765,
+          "end": 2.955,
+          "duration": 0.19,
+          "frameStart": 166,
+          "frameEnd": 177,
           "confidence": 0.92
         },
         {
           "index": 8,
-          "word": "global",
-          "clean": "global",
-          "start": 2.395,
-          "end": 2.794,
-          "duration": 0.399,
-          "frameStart": 144,
-          "frameEnd": 168,
+          "word": "ocurre",
+          "clean": "ocurre",
+          "start": 2.967,
+          "end": 3.359,
+          "duration": 0.392,
+          "frameStart": 178,
+          "frameEnd": 202,
           "confidence": 0.92
         },
         {
           "index": 9,
-          "word": "cambió",
-          "clean": "cambio",
-          "start": 2.806,
-          "end": 3.205,
-          "duration": 0.399,
-          "frameStart": 168,
-          "frameEnd": 192,
+          "word": "en",
+          "clean": "en",
+          "start": 3.371,
+          "end": 3.494,
+          "duration": 0.123,
+          "frameStart": 202,
+          "frameEnd": 210,
           "confidence": 0.92
         },
         {
           "index": 10,
-          "word": "para",
-          "clean": "para",
-          "start": 3.217,
-          "end": 3.479,
-          "duration": 0.262,
-          "frameStart": 193,
-          "frameEnd": 209,
+          "word": "la",
+          "clean": "la",
+          "start": 3.506,
+          "end": 3.628,
+          "duration": 0.122,
+          "frameStart": 210,
+          "frameEnd": 218,
+          "confidence": 0.92
+        },
+        {
+          "index": 11,
+          "word": "actualidad",
+          "clean": "actualidad",
+          "start": 3.64,
+          "end": 4.302,
+          "duration": 0.662,
+          "frameStart": 218,
+          "frameEnd": 258,
           "confidence": 0.92
         }
       ]
     },
     {
       "index": 3,
-      "text": "siempre.",
-      "start": 3.491,
-      "end": 3.958,
-      "duration": 0.467,
-      "frameStart": 209,
-      "frameEnd": 237,
+      "text": "no son solo noticias:",
+      "start": 4.314,
+      "end": 5.51,
+      "duration": 1.196,
+      "frameStart": 259,
+      "frameEnd": 331,
       "words": [
         {
-          "index": 11,
-          "word": "siempre.",
-          "clean": "siempre",
-          "start": 3.491,
-          "end": 3.958,
-          "duration": 0.467,
-          "frameStart": 209,
-          "frameEnd": 237,
+          "index": 12,
+          "word": "no",
+          "clean": "no",
+          "start": 4.314,
+          "end": 4.436,
+          "duration": 0.122,
+          "frameStart": 259,
+          "frameEnd": 266,
+          "confidence": 0.92
+        },
+        {
+          "index": 13,
+          "word": "son",
+          "clean": "son",
+          "start": 4.448,
+          "end": 4.638,
+          "duration": 0.19,
+          "frameStart": 267,
+          "frameEnd": 278,
+          "confidence": 0.92
+        },
+        {
+          "index": 14,
+          "word": "solo",
+          "clean": "solo",
+          "start": 4.65,
+          "end": 4.908,
+          "duration": 0.258,
+          "frameStart": 279,
+          "frameEnd": 294,
+          "confidence": 0.92
+        },
+        {
+          "index": 15,
+          "word": "noticias:",
+          "clean": "noticias",
+          "start": 4.92,
+          "end": 5.51,
+          "duration": 0.59,
+          "frameStart": 295,
+          "frameEnd": 331,
           "confidence": 0.92
         }
       ]
     },
     {
       "index": 4,
-      "text": "Mientras los mercados tradicionales operaban",
-      "start": 4.61,
-      "end": 7.245,
-      "duration": 2.635,
-      "frameStart": 277,
-      "frameEnd": 435,
+      "text": "son las fuerzas que están transformando",
+      "start": 5.522,
+      "end": 7.8,
+      "duration": 2.278,
+      "frameStart": 331,
+      "frameEnd": 468,
       "words": [
         {
-          "index": 12,
-          "word": "Mientras",
-          "clean": "mientras",
-          "start": 4.61,
-          "end": 5.127,
-          "duration": 0.517,
-          "frameStart": 277,
-          "frameEnd": 308,
-          "confidence": 0.92
-        },
-        {
-          "index": 13,
-          "word": "los",
-          "clean": "los",
-          "start": 5.139,
-          "end": 5.326,
-          "duration": 0.187,
-          "frameStart": 308,
-          "frameEnd": 320,
-          "confidence": 0.92
-        },
-        {
-          "index": 14,
-          "word": "mercados",
-          "clean": "mercados",
-          "start": 5.338,
-          "end": 5.855,
-          "duration": 0.517,
-          "frameStart": 320,
-          "frameEnd": 351,
-          "confidence": 0.92
-        },
-        {
-          "index": 15,
-          "word": "tradicionales",
-          "clean": "tradicionales",
-          "start": 5.867,
-          "end": 6.715,
-          "duration": 0.848,
-          "frameStart": 352,
-          "frameEnd": 403,
-          "confidence": 0.92
-        },
-        {
           "index": 16,
-          "word": "operaban",
-          "clean": "operaban",
-          "start": 6.727,
-          "end": 7.245,
-          "duration": 0.518,
-          "frameStart": 404,
-          "frameEnd": 435,
+          "word": "son",
+          "clean": "son",
+          "start": 5.522,
+          "end": 5.712,
+          "duration": 0.19,
+          "frameStart": 331,
+          "frameEnd": 343,
+          "confidence": 0.92
+        },
+        {
+          "index": 17,
+          "word": "las",
+          "clean": "las",
+          "start": 5.724,
+          "end": 5.914,
+          "duration": 0.19,
+          "frameStart": 343,
+          "frameEnd": 355,
+          "confidence": 0.92
+        },
+        {
+          "index": 18,
+          "word": "fuerzas",
+          "clean": "fuerzas",
+          "start": 5.926,
+          "end": 6.386,
+          "duration": 0.46,
+          "frameStart": 356,
+          "frameEnd": 383,
+          "confidence": 0.92
+        },
+        {
+          "index": 19,
+          "word": "que",
+          "clean": "que",
+          "start": 6.398,
+          "end": 6.588,
+          "duration": 0.19,
+          "frameStart": 384,
+          "frameEnd": 395,
+          "confidence": 0.92
+        },
+        {
+          "index": 20,
+          "word": "están",
+          "clean": "estan",
+          "start": 6.6,
+          "end": 6.924,
+          "duration": 0.324,
+          "frameStart": 396,
+          "frameEnd": 415,
+          "confidence": 0.92
+        },
+        {
+          "index": 21,
+          "word": "transformando",
+          "clean": "transformando",
+          "start": 6.936,
+          "end": 7.8,
+          "duration": 0.864,
+          "frameStart": 416,
+          "frameEnd": 468,
           "confidence": 0.92
         }
       ]
     },
     {
       "index": 5,
-      "text": "a ciegas, algoritmos invisibles comenzaron",
-      "start": 7.257,
-      "end": 9.806,
-      "duration": 2.549,
-      "frameStart": 435,
-      "frameEnd": 588,
+      "text": "nuestra época a una velocidad sin",
+      "start": 7.812,
+      "end": 9.737,
+      "duration": 1.925,
+      "frameStart": 469,
+      "frameEnd": 584,
       "words": [
         {
-          "index": 17,
+          "index": 22,
+          "word": "nuestra",
+          "clean": "nuestra",
+          "start": 7.812,
+          "end": 8.271,
+          "duration": 0.459,
+          "frameStart": 469,
+          "frameEnd": 496,
+          "confidence": 0.92
+        },
+        {
+          "index": 23,
+          "word": "época",
+          "clean": "epoca",
+          "start": 8.283,
+          "end": 8.608,
+          "duration": 0.325,
+          "frameStart": 497,
+          "frameEnd": 516,
+          "confidence": 0.92
+        },
+        {
+          "index": 24,
           "word": "a",
           "clean": "a",
-          "start": 7.257,
-          "end": 7.361,
-          "duration": 0.104,
-          "frameStart": 435,
-          "frameEnd": 442,
+          "start": 8.62,
+          "end": 8.727,
+          "duration": 0.107,
+          "frameStart": 517,
+          "frameEnd": 524,
           "confidence": 0.92
         },
         {
-          "index": 18,
-          "word": "ciegas,",
-          "clean": "ciegas",
-          "start": 7.373,
-          "end": 7.821,
-          "duration": 0.448,
-          "frameStart": 442,
-          "frameEnd": 469,
+          "index": 25,
+          "word": "una",
+          "clean": "una",
+          "start": 8.739,
+          "end": 8.929,
+          "duration": 0.19,
+          "frameStart": 524,
+          "frameEnd": 536,
           "confidence": 0.92
         },
         {
-          "index": 19,
-          "word": "algoritmos",
-          "clean": "algoritmos",
-          "start": 7.833,
-          "end": 8.482,
-          "duration": 0.649,
-          "frameStart": 470,
-          "frameEnd": 509,
+          "index": 26,
+          "word": "velocidad",
+          "clean": "velocidad",
+          "start": 8.941,
+          "end": 9.535,
+          "duration": 0.594,
+          "frameStart": 536,
+          "frameEnd": 572,
           "confidence": 0.92
         },
         {
-          "index": 20,
-          "word": "invisibles",
-          "clean": "invisibles",
-          "start": 8.494,
-          "end": 9.144,
-          "duration": 0.65,
-          "frameStart": 510,
-          "frameEnd": 549,
-          "confidence": 0.92
-        },
-        {
-          "index": 21,
-          "word": "comenzaron",
-          "clean": "comenzaron",
-          "start": 9.156,
-          "end": 9.806,
-          "duration": 0.65,
-          "frameStart": 549,
-          "frameEnd": 588,
+          "index": 27,
+          "word": "sin",
+          "clean": "sin",
+          "start": 9.547,
+          "end": 9.737,
+          "duration": 0.19,
+          "frameStart": 573,
+          "frameEnd": 584,
           "confidence": 0.92
         }
       ]
     },
     {
       "index": 6,
-      "text": "a mover más de 7 billones",
-      "start": 9.818,
-      "end": 11.351,
-      "duration": 1.533,
-      "frameStart": 589,
-      "frameEnd": 681,
+      "text": "precedentes.",
+      "start": 9.749,
+      "end": 10.478,
+      "duration": 0.729,
+      "frameStart": 585,
+      "frameEnd": 629,
       "words": [
         {
-          "index": 22,
-          "word": "a",
-          "clean": "a",
-          "start": 9.818,
-          "end": 9.922,
-          "duration": 0.104,
-          "frameStart": 589,
-          "frameEnd": 595,
-          "confidence": 0.92
-        },
-        {
-          "index": 23,
-          "word": "mover",
-          "clean": "mover",
-          "start": 9.934,
-          "end": 10.253,
-          "duration": 0.319,
-          "frameStart": 596,
-          "frameEnd": 615,
-          "confidence": 0.92
-        },
-        {
-          "index": 24,
-          "word": "más",
-          "clean": "mas",
-          "start": 10.265,
-          "end": 10.452,
-          "duration": 0.187,
-          "frameStart": 616,
-          "frameEnd": 627,
-          "confidence": 0.92
-        },
-        {
-          "index": 25,
-          "word": "de",
-          "clean": "de",
-          "start": 10.464,
-          "end": 10.584,
-          "duration": 0.12,
-          "frameStart": 628,
-          "frameEnd": 635,
-          "confidence": 0.92
-        },
-        {
-          "index": 26,
-          "word": "7",
-          "clean": "7",
-          "start": 10.596,
-          "end": 10.822,
-          "duration": 0.226,
-          "frameStart": 636,
-          "frameEnd": 649,
-          "confidence": 0.92
-        },
-        {
-          "index": 27,
-          "word": "billones",
-          "clean": "billones",
-          "start": 10.834,
-          "end": 11.351,
-          "duration": 0.517,
-          "frameStart": 650,
-          "frameEnd": 681,
+          "index": 28,
+          "word": "precedentes.",
+          "clean": "precedentes",
+          "start": 9.749,
+          "end": 10.478,
+          "duration": 0.729,
+          "frameStart": 585,
+          "frameEnd": 629,
           "confidence": 0.92
         }
       ]
     },
     {
       "index": 7,
-      "text": "de dólares por segundo.",
-      "start": 11.363,
-      "end": 12.608,
-      "duration": 1.245,
-      "frameStart": 682,
-      "frameEnd": 756,
+      "text": "Desde la tecnología que redefine la",
+      "start": 11.14,
+      "end": 13.078,
+      "duration": 1.938,
+      "frameStart": 668,
+      "frameEnd": 785,
       "words": [
         {
-          "index": 28,
-          "word": "de",
-          "clean": "de",
-          "start": 11.363,
-          "end": 11.483,
-          "duration": 0.12,
-          "frameStart": 682,
-          "frameEnd": 689,
-          "confidence": 0.92
-        },
-        {
           "index": 29,
-          "word": "dólares",
-          "clean": "dolares",
-          "start": 11.495,
-          "end": 11.946,
-          "duration": 0.451,
-          "frameStart": 690,
-          "frameEnd": 717,
+          "word": "Desde",
+          "clean": "desde",
+          "start": 11.14,
+          "end": 11.453,
+          "duration": 0.313,
+          "frameStart": 668,
+          "frameEnd": 687,
           "confidence": 0.92
         },
         {
           "index": 30,
-          "word": "por",
-          "clean": "por",
-          "start": 11.958,
-          "end": 12.145,
-          "duration": 0.187,
-          "frameStart": 717,
-          "frameEnd": 729,
+          "word": "la",
+          "clean": "la",
+          "start": 11.465,
+          "end": 11.583,
+          "duration": 0.118,
+          "frameStart": 688,
+          "frameEnd": 695,
           "confidence": 0.92
         },
         {
           "index": 31,
-          "word": "segundo.",
-          "clean": "segundo",
-          "start": 12.157,
-          "end": 12.608,
-          "duration": 0.451,
-          "frameStart": 729,
-          "frameEnd": 756,
+          "word": "tecnología",
+          "clean": "tecnologia",
+          "start": 11.595,
+          "end": 12.233,
+          "duration": 0.638,
+          "frameStart": 696,
+          "frameEnd": 734,
+          "confidence": 0.92
+        },
+        {
+          "index": 32,
+          "word": "que",
+          "clean": "que",
+          "start": 12.245,
+          "end": 12.428,
+          "duration": 0.183,
+          "frameStart": 735,
+          "frameEnd": 746,
+          "confidence": 0.92
+        },
+        {
+          "index": 33,
+          "word": "redefine",
+          "clean": "redefine",
+          "start": 12.44,
+          "end": 12.948,
+          "duration": 0.508,
+          "frameStart": 746,
+          "frameEnd": 777,
+          "confidence": 0.92
+        },
+        {
+          "index": 34,
+          "word": "la",
+          "clean": "la",
+          "start": 12.96,
+          "end": 13.078,
+          "duration": 0.118,
+          "frameStart": 778,
+          "frameEnd": 785,
           "confidence": 0.92
         }
       ]
     },
     {
       "index": 8,
-      "text": "Hoy descubrirás cómo 3 decisiones silenciosas",
-      "start": 13.34,
-      "end": 16.126,
-      "duration": 2.786,
-      "frameStart": 800,
-      "frameEnd": 968,
+      "text": "vida, hasta las decisiones que dibujan",
+      "start": 13.09,
+      "end": 15.218,
+      "duration": 2.128,
+      "frameStart": 785,
+      "frameEnd": 913,
       "words": [
         {
-          "index": 32,
-          "word": "Hoy",
-          "clean": "hoy",
-          "start": 13.34,
-          "end": 13.525,
-          "duration": 0.185,
-          "frameStart": 800,
-          "frameEnd": 812,
-          "confidence": 0.92
-        },
-        {
-          "index": 33,
-          "word": "descubrirás",
-          "clean": "descubriras",
-          "start": 13.537,
-          "end": 14.248,
-          "duration": 0.711,
-          "frameStart": 812,
-          "frameEnd": 855,
-          "confidence": 0.92
-        },
-        {
-          "index": 34,
-          "word": "cómo",
-          "clean": "como",
-          "start": 14.26,
-          "end": 14.511,
-          "duration": 0.251,
-          "frameStart": 856,
-          "frameEnd": 871,
-          "confidence": 0.92
-        },
-        {
           "index": 35,
-          "word": "3",
-          "clean": "3",
-          "start": 14.523,
-          "end": 14.746,
-          "duration": 0.223,
-          "frameStart": 871,
-          "frameEnd": 885,
+          "word": "vida,",
+          "clean": "vida",
+          "start": 13.09,
+          "end": 13.399,
+          "duration": 0.309,
+          "frameStart": 785,
+          "frameEnd": 804,
           "confidence": 0.92
         },
         {
           "index": 36,
-          "word": "decisiones",
-          "clean": "decisiones",
-          "start": 14.758,
-          "end": 15.403,
-          "duration": 0.645,
-          "frameStart": 885,
-          "frameEnd": 924,
+          "word": "hasta",
+          "clean": "hasta",
+          "start": 13.411,
+          "end": 13.724,
+          "duration": 0.313,
+          "frameStart": 805,
+          "frameEnd": 823,
           "confidence": 0.92
         },
         {
           "index": 37,
-          "word": "silenciosas",
-          "clean": "silenciosas",
-          "start": 15.415,
-          "end": 16.126,
-          "duration": 0.711,
-          "frameStart": 925,
-          "frameEnd": 968,
+          "word": "las",
+          "clean": "las",
+          "start": 13.736,
+          "end": 13.918,
+          "duration": 0.182,
+          "frameStart": 824,
+          "frameEnd": 835,
+          "confidence": 0.92
+        },
+        {
+          "index": 38,
+          "word": "decisiones",
+          "clean": "decisiones",
+          "start": 13.93,
+          "end": 14.568,
+          "duration": 0.638,
+          "frameStart": 836,
+          "frameEnd": 874,
+          "confidence": 0.92
+        },
+        {
+          "index": 39,
+          "word": "que",
+          "clean": "que",
+          "start": 14.58,
+          "end": 14.763,
+          "duration": 0.183,
+          "frameStart": 875,
+          "frameEnd": 886,
+          "confidence": 0.92
+        },
+        {
+          "index": 40,
+          "word": "dibujan",
+          "clean": "dibujan",
+          "start": 14.775,
+          "end": 15.218,
+          "duration": 0.443,
+          "frameStart": 886,
+          "frameEnd": 913,
           "confidence": 0.92
         }
       ]
     },
     {
       "index": 9,
-      "text": "reescribieron las reglas del poder económico",
-      "start": 16.138,
-      "end": 18.688,
-      "duration": 2.55,
-      "frameStart": 968,
-      "frameEnd": 1121,
+      "text": "el futuro.",
+      "start": 15.23,
+      "end": 15.738,
+      "duration": 0.508,
+      "frameStart": 914,
+      "frameEnd": 944,
       "words": [
         {
-          "index": 38,
-          "word": "reescribieron",
-          "clean": "reescribieron",
-          "start": 16.138,
-          "end": 16.98,
-          "duration": 0.842,
-          "frameStart": 968,
-          "frameEnd": 1019,
-          "confidence": 0.92
-        },
-        {
-          "index": 39,
-          "word": "las",
-          "clean": "las",
-          "start": 16.992,
-          "end": 17.177,
-          "duration": 0.185,
-          "frameStart": 1020,
-          "frameEnd": 1031,
-          "confidence": 0.92
-        },
-        {
-          "index": 40,
-          "word": "reglas",
-          "clean": "reglas",
-          "start": 17.189,
-          "end": 17.571,
-          "duration": 0.382,
-          "frameStart": 1031,
-          "frameEnd": 1054,
-          "confidence": 0.92
-        },
-        {
           "index": 41,
-          "word": "del",
-          "clean": "del",
-          "start": 17.583,
-          "end": 17.768,
-          "duration": 0.185,
-          "frameStart": 1055,
-          "frameEnd": 1066,
+          "word": "el",
+          "clean": "el",
+          "start": 15.23,
+          "end": 15.348,
+          "duration": 0.118,
+          "frameStart": 914,
+          "frameEnd": 921,
           "confidence": 0.92
         },
         {
           "index": 42,
-          "word": "poder",
-          "clean": "poder",
-          "start": 17.78,
-          "end": 18.097,
-          "duration": 0.317,
-          "frameStart": 1067,
-          "frameEnd": 1086,
-          "confidence": 0.92
-        },
-        {
-          "index": 43,
-          "word": "económico",
-          "clean": "economico",
-          "start": 18.109,
-          "end": 18.688,
-          "duration": 0.579,
-          "frameStart": 1087,
-          "frameEnd": 1121,
+          "word": "futuro.",
+          "clean": "futuro",
+          "start": 15.36,
+          "end": 15.738,
+          "duration": 0.378,
+          "frameStart": 922,
+          "frameEnd": 944,
           "confidence": 0.92
         }
       ]
     },
     {
       "index": 10,
-      "text": "moderno.",
-      "start": 18.7,
-      "end": 19.148,
-      "duration": 0.448,
-      "frameStart": 1122,
-      "frameEnd": 1149,
+      "text": "Todo conectado, todo en movimiento,",
+      "start": 16.34,
+      "end": 18.635,
+      "duration": 2.295,
+      "frameStart": 980,
+      "frameEnd": 1118,
       "words": [
         {
+          "index": 43,
+          "word": "Todo",
+          "clean": "todo",
+          "start": 16.34,
+          "end": 16.627,
+          "duration": 0.287,
+          "frameStart": 980,
+          "frameEnd": 998,
+          "confidence": 0.92
+        },
+        {
           "index": 44,
-          "word": "moderno.",
-          "clean": "moderno",
-          "start": 18.7,
-          "end": 19.148,
-          "duration": 0.448,
-          "frameStart": 1122,
-          "frameEnd": 1149,
+          "word": "conectado,",
+          "clean": "conectado",
+          "start": 16.639,
+          "end": 17.369,
+          "duration": 0.73,
+          "frameStart": 998,
+          "frameEnd": 1042,
+          "confidence": 0.92
+        },
+        {
+          "index": 45,
+          "word": "todo",
+          "clean": "todo",
+          "start": 17.381,
+          "end": 17.668,
+          "duration": 0.287,
+          "frameStart": 1043,
+          "frameEnd": 1060,
+          "confidence": 0.92
+        },
+        {
+          "index": 46,
+          "word": "en",
+          "clean": "en",
+          "start": 17.68,
+          "end": 17.817,
+          "duration": 0.137,
+          "frameStart": 1061,
+          "frameEnd": 1069,
+          "confidence": 0.92
+        },
+        {
+          "index": 47,
+          "word": "movimiento,",
+          "clean": "movimiento",
+          "start": 17.829,
+          "end": 18.635,
+          "duration": 0.806,
+          "frameStart": 1070,
+          "frameEnd": 1118,
+          "confidence": 0.92
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "text": "ahora.",
+      "start": 18.647,
+      "end": 19.008,
+      "duration": 0.361,
+      "frameStart": 1119,
+      "frameEnd": 1140,
+      "words": [
+        {
+          "index": 48,
+          "word": "ahora.",
+          "clean": "ahora",
+          "start": 18.647,
+          "end": 19.008,
+          "duration": 0.361,
+          "frameStart": 1119,
+          "frameEnd": 1140,
           "confidence": 0.92
         }
       ]
@@ -618,898 +673,964 @@
   "words": [
     {
       "index": 0,
-      "word": "En",
-      "clean": "en",
-      "start": 0.03,
-      "end": 0.155,
-      "duration": 0.125,
-      "frameStart": 2,
-      "frameEnd": 9,
+      "word": "Cada",
+      "clean": "cada",
+      "start": 0.02,
+      "end": 0.324,
+      "duration": 0.304,
+      "frameStart": 1,
+      "frameEnd": 19,
       "confidence": 0.92
     },
     {
       "index": 1,
-      "word": "menos",
-      "clean": "menos",
-      "start": 0.167,
-      "end": 0.497,
-      "duration": 0.33,
-      "frameStart": 10,
-      "frameEnd": 30,
-      "confidence": 0.92
-    },
-    {
-      "index": 2,
-      "word": "de",
-      "clean": "de",
-      "start": 0.509,
-      "end": 0.634,
-      "duration": 0.125,
-      "frameStart": 31,
+      "word": "día,",
+      "clean": "dia",
+      "start": 0.336,
+      "end": 0.636,
+      "duration": 0.3,
+      "frameStart": 20,
       "frameEnd": 38,
       "confidence": 0.92
     },
     {
-      "index": 3,
-      "word": "10",
-      "clean": "10",
-      "start": 0.646,
-      "end": 0.949,
-      "duration": 0.303,
+      "index": 2,
+      "word": "el",
+      "clean": "el",
+      "start": 0.648,
+      "end": 0.794,
+      "duration": 0.146,
       "frameStart": 39,
-      "frameEnd": 57,
+      "frameEnd": 48,
+      "confidence": 0.92
+    },
+    {
+      "index": 3,
+      "word": "mundo",
+      "clean": "mundo",
+      "start": 0.806,
+      "end": 1.189,
+      "duration": 0.383,
+      "frameStart": 48,
+      "frameEnd": 71,
       "confidence": 0.92
     },
     {
       "index": 4,
-      "word": "años,",
-      "clean": "anos",
-      "start": 0.961,
-      "end": 1.287,
-      "duration": 0.326,
-      "frameStart": 58,
-      "frameEnd": 77,
+      "word": "se",
+      "clean": "se",
+      "start": 1.201,
+      "end": 1.347,
+      "duration": 0.146,
+      "frameStart": 72,
+      "frameEnd": 81,
       "confidence": 0.92
     },
     {
       "index": 5,
-      "word": "el",
-      "clean": "el",
-      "start": 1.299,
-      "end": 1.424,
-      "duration": 0.125,
-      "frameStart": 78,
-      "frameEnd": 85,
+      "word": "reescribe.",
+      "clean": "reescribe",
+      "start": 1.359,
+      "end": 2.058,
+      "duration": 0.699,
+      "frameStart": 82,
+      "frameEnd": 123,
       "confidence": 0.92
     },
     {
       "index": 6,
-      "word": "mapa",
-      "clean": "mapa",
-      "start": 1.436,
-      "end": 1.698,
-      "duration": 0.262,
-      "frameStart": 86,
-      "frameEnd": 102,
+      "word": "Lo",
+      "clean": "lo",
+      "start": 2.63,
+      "end": 2.753,
+      "duration": 0.123,
+      "frameStart": 158,
+      "frameEnd": 165,
       "confidence": 0.92
     },
     {
       "index": 7,
-      "word": "financiero",
-      "clean": "financiero",
-      "start": 1.71,
-      "end": 2.383,
-      "duration": 0.673,
-      "frameStart": 103,
-      "frameEnd": 143,
+      "word": "que",
+      "clean": "que",
+      "start": 2.765,
+      "end": 2.955,
+      "duration": 0.19,
+      "frameStart": 166,
+      "frameEnd": 177,
       "confidence": 0.92
     },
     {
       "index": 8,
-      "word": "global",
-      "clean": "global",
-      "start": 2.395,
-      "end": 2.794,
-      "duration": 0.399,
-      "frameStart": 144,
-      "frameEnd": 168,
+      "word": "ocurre",
+      "clean": "ocurre",
+      "start": 2.967,
+      "end": 3.359,
+      "duration": 0.392,
+      "frameStart": 178,
+      "frameEnd": 202,
       "confidence": 0.92
     },
     {
       "index": 9,
-      "word": "cambió",
-      "clean": "cambio",
-      "start": 2.806,
-      "end": 3.205,
-      "duration": 0.399,
-      "frameStart": 168,
-      "frameEnd": 192,
+      "word": "en",
+      "clean": "en",
+      "start": 3.371,
+      "end": 3.494,
+      "duration": 0.123,
+      "frameStart": 202,
+      "frameEnd": 210,
       "confidence": 0.92
     },
     {
       "index": 10,
-      "word": "para",
-      "clean": "para",
-      "start": 3.217,
-      "end": 3.479,
-      "duration": 0.262,
-      "frameStart": 193,
-      "frameEnd": 209,
+      "word": "la",
+      "clean": "la",
+      "start": 3.506,
+      "end": 3.628,
+      "duration": 0.122,
+      "frameStart": 210,
+      "frameEnd": 218,
       "confidence": 0.92
     },
     {
       "index": 11,
-      "word": "siempre.",
-      "clean": "siempre",
-      "start": 3.491,
-      "end": 3.958,
-      "duration": 0.467,
-      "frameStart": 209,
-      "frameEnd": 237,
+      "word": "actualidad",
+      "clean": "actualidad",
+      "start": 3.64,
+      "end": 4.302,
+      "duration": 0.662,
+      "frameStart": 218,
+      "frameEnd": 258,
       "confidence": 0.92
     },
     {
       "index": 12,
-      "word": "Mientras",
-      "clean": "mientras",
-      "start": 4.61,
-      "end": 5.127,
-      "duration": 0.517,
-      "frameStart": 277,
-      "frameEnd": 308,
+      "word": "no",
+      "clean": "no",
+      "start": 4.314,
+      "end": 4.436,
+      "duration": 0.122,
+      "frameStart": 259,
+      "frameEnd": 266,
       "confidence": 0.92
     },
     {
       "index": 13,
-      "word": "los",
-      "clean": "los",
-      "start": 5.139,
-      "end": 5.326,
-      "duration": 0.187,
-      "frameStart": 308,
-      "frameEnd": 320,
+      "word": "son",
+      "clean": "son",
+      "start": 4.448,
+      "end": 4.638,
+      "duration": 0.19,
+      "frameStart": 267,
+      "frameEnd": 278,
       "confidence": 0.92
     },
     {
       "index": 14,
-      "word": "mercados",
-      "clean": "mercados",
-      "start": 5.338,
-      "end": 5.855,
-      "duration": 0.517,
-      "frameStart": 320,
-      "frameEnd": 351,
+      "word": "solo",
+      "clean": "solo",
+      "start": 4.65,
+      "end": 4.908,
+      "duration": 0.258,
+      "frameStart": 279,
+      "frameEnd": 294,
       "confidence": 0.92
     },
     {
       "index": 15,
-      "word": "tradicionales",
-      "clean": "tradicionales",
-      "start": 5.867,
-      "end": 6.715,
-      "duration": 0.848,
-      "frameStart": 352,
-      "frameEnd": 403,
+      "word": "noticias:",
+      "clean": "noticias",
+      "start": 4.92,
+      "end": 5.51,
+      "duration": 0.59,
+      "frameStart": 295,
+      "frameEnd": 331,
       "confidence": 0.92
     },
     {
       "index": 16,
-      "word": "operaban",
-      "clean": "operaban",
-      "start": 6.727,
-      "end": 7.245,
-      "duration": 0.518,
-      "frameStart": 404,
-      "frameEnd": 435,
+      "word": "son",
+      "clean": "son",
+      "start": 5.522,
+      "end": 5.712,
+      "duration": 0.19,
+      "frameStart": 331,
+      "frameEnd": 343,
       "confidence": 0.92
     },
     {
       "index": 17,
-      "word": "a",
-      "clean": "a",
-      "start": 7.257,
-      "end": 7.361,
-      "duration": 0.104,
-      "frameStart": 435,
-      "frameEnd": 442,
+      "word": "las",
+      "clean": "las",
+      "start": 5.724,
+      "end": 5.914,
+      "duration": 0.19,
+      "frameStart": 343,
+      "frameEnd": 355,
       "confidence": 0.92
     },
     {
       "index": 18,
-      "word": "ciegas,",
-      "clean": "ciegas",
-      "start": 7.373,
-      "end": 7.821,
-      "duration": 0.448,
-      "frameStart": 442,
-      "frameEnd": 469,
+      "word": "fuerzas",
+      "clean": "fuerzas",
+      "start": 5.926,
+      "end": 6.386,
+      "duration": 0.46,
+      "frameStart": 356,
+      "frameEnd": 383,
       "confidence": 0.92
     },
     {
       "index": 19,
-      "word": "algoritmos",
-      "clean": "algoritmos",
-      "start": 7.833,
-      "end": 8.482,
-      "duration": 0.649,
-      "frameStart": 470,
-      "frameEnd": 509,
+      "word": "que",
+      "clean": "que",
+      "start": 6.398,
+      "end": 6.588,
+      "duration": 0.19,
+      "frameStart": 384,
+      "frameEnd": 395,
       "confidence": 0.92
     },
     {
       "index": 20,
-      "word": "invisibles",
-      "clean": "invisibles",
-      "start": 8.494,
-      "end": 9.144,
-      "duration": 0.65,
-      "frameStart": 510,
-      "frameEnd": 549,
+      "word": "están",
+      "clean": "estan",
+      "start": 6.6,
+      "end": 6.924,
+      "duration": 0.324,
+      "frameStart": 396,
+      "frameEnd": 415,
       "confidence": 0.92
     },
     {
       "index": 21,
-      "word": "comenzaron",
-      "clean": "comenzaron",
-      "start": 9.156,
-      "end": 9.806,
-      "duration": 0.65,
-      "frameStart": 549,
-      "frameEnd": 588,
+      "word": "transformando",
+      "clean": "transformando",
+      "start": 6.936,
+      "end": 7.8,
+      "duration": 0.864,
+      "frameStart": 416,
+      "frameEnd": 468,
       "confidence": 0.92
     },
     {
       "index": 22,
-      "word": "a",
-      "clean": "a",
-      "start": 9.818,
-      "end": 9.922,
-      "duration": 0.104,
-      "frameStart": 589,
-      "frameEnd": 595,
+      "word": "nuestra",
+      "clean": "nuestra",
+      "start": 7.812,
+      "end": 8.271,
+      "duration": 0.459,
+      "frameStart": 469,
+      "frameEnd": 496,
       "confidence": 0.92
     },
     {
       "index": 23,
-      "word": "mover",
-      "clean": "mover",
-      "start": 9.934,
-      "end": 10.253,
-      "duration": 0.319,
-      "frameStart": 596,
-      "frameEnd": 615,
+      "word": "época",
+      "clean": "epoca",
+      "start": 8.283,
+      "end": 8.608,
+      "duration": 0.325,
+      "frameStart": 497,
+      "frameEnd": 516,
       "confidence": 0.92
     },
     {
       "index": 24,
-      "word": "más",
-      "clean": "mas",
-      "start": 10.265,
-      "end": 10.452,
-      "duration": 0.187,
-      "frameStart": 616,
-      "frameEnd": 627,
+      "word": "a",
+      "clean": "a",
+      "start": 8.62,
+      "end": 8.727,
+      "duration": 0.107,
+      "frameStart": 517,
+      "frameEnd": 524,
       "confidence": 0.92
     },
     {
       "index": 25,
-      "word": "de",
-      "clean": "de",
-      "start": 10.464,
-      "end": 10.584,
-      "duration": 0.12,
-      "frameStart": 628,
-      "frameEnd": 635,
+      "word": "una",
+      "clean": "una",
+      "start": 8.739,
+      "end": 8.929,
+      "duration": 0.19,
+      "frameStart": 524,
+      "frameEnd": 536,
       "confidence": 0.92
     },
     {
       "index": 26,
-      "word": "7",
-      "clean": "7",
-      "start": 10.596,
-      "end": 10.822,
-      "duration": 0.226,
-      "frameStart": 636,
-      "frameEnd": 649,
+      "word": "velocidad",
+      "clean": "velocidad",
+      "start": 8.941,
+      "end": 9.535,
+      "duration": 0.594,
+      "frameStart": 536,
+      "frameEnd": 572,
       "confidence": 0.92
     },
     {
       "index": 27,
-      "word": "billones",
-      "clean": "billones",
-      "start": 10.834,
-      "end": 11.351,
-      "duration": 0.517,
-      "frameStart": 650,
-      "frameEnd": 681,
+      "word": "sin",
+      "clean": "sin",
+      "start": 9.547,
+      "end": 9.737,
+      "duration": 0.19,
+      "frameStart": 573,
+      "frameEnd": 584,
       "confidence": 0.92
     },
     {
       "index": 28,
-      "word": "de",
-      "clean": "de",
-      "start": 11.363,
-      "end": 11.483,
-      "duration": 0.12,
-      "frameStart": 682,
-      "frameEnd": 689,
+      "word": "precedentes.",
+      "clean": "precedentes",
+      "start": 9.749,
+      "end": 10.478,
+      "duration": 0.729,
+      "frameStart": 585,
+      "frameEnd": 629,
       "confidence": 0.92
     },
     {
       "index": 29,
-      "word": "dólares",
-      "clean": "dolares",
-      "start": 11.495,
-      "end": 11.946,
-      "duration": 0.451,
-      "frameStart": 690,
-      "frameEnd": 717,
+      "word": "Desde",
+      "clean": "desde",
+      "start": 11.14,
+      "end": 11.453,
+      "duration": 0.313,
+      "frameStart": 668,
+      "frameEnd": 687,
       "confidence": 0.92
     },
     {
       "index": 30,
-      "word": "por",
-      "clean": "por",
-      "start": 11.958,
-      "end": 12.145,
-      "duration": 0.187,
-      "frameStart": 717,
-      "frameEnd": 729,
+      "word": "la",
+      "clean": "la",
+      "start": 11.465,
+      "end": 11.583,
+      "duration": 0.118,
+      "frameStart": 688,
+      "frameEnd": 695,
       "confidence": 0.92
     },
     {
       "index": 31,
-      "word": "segundo.",
-      "clean": "segundo",
-      "start": 12.157,
-      "end": 12.608,
-      "duration": 0.451,
-      "frameStart": 729,
-      "frameEnd": 756,
+      "word": "tecnología",
+      "clean": "tecnologia",
+      "start": 11.595,
+      "end": 12.233,
+      "duration": 0.638,
+      "frameStart": 696,
+      "frameEnd": 734,
       "confidence": 0.92
     },
     {
       "index": 32,
-      "word": "Hoy",
-      "clean": "hoy",
-      "start": 13.34,
-      "end": 13.525,
-      "duration": 0.185,
-      "frameStart": 800,
-      "frameEnd": 812,
+      "word": "que",
+      "clean": "que",
+      "start": 12.245,
+      "end": 12.428,
+      "duration": 0.183,
+      "frameStart": 735,
+      "frameEnd": 746,
       "confidence": 0.92
     },
     {
       "index": 33,
-      "word": "descubrirás",
-      "clean": "descubriras",
-      "start": 13.537,
-      "end": 14.248,
-      "duration": 0.711,
-      "frameStart": 812,
-      "frameEnd": 855,
+      "word": "redefine",
+      "clean": "redefine",
+      "start": 12.44,
+      "end": 12.948,
+      "duration": 0.508,
+      "frameStart": 746,
+      "frameEnd": 777,
       "confidence": 0.92
     },
     {
       "index": 34,
-      "word": "cómo",
-      "clean": "como",
-      "start": 14.26,
-      "end": 14.511,
-      "duration": 0.251,
-      "frameStart": 856,
-      "frameEnd": 871,
+      "word": "la",
+      "clean": "la",
+      "start": 12.96,
+      "end": 13.078,
+      "duration": 0.118,
+      "frameStart": 778,
+      "frameEnd": 785,
       "confidence": 0.92
     },
     {
       "index": 35,
-      "word": "3",
-      "clean": "3",
-      "start": 14.523,
-      "end": 14.746,
-      "duration": 0.223,
-      "frameStart": 871,
-      "frameEnd": 885,
+      "word": "vida,",
+      "clean": "vida",
+      "start": 13.09,
+      "end": 13.399,
+      "duration": 0.309,
+      "frameStart": 785,
+      "frameEnd": 804,
       "confidence": 0.92
     },
     {
       "index": 36,
-      "word": "decisiones",
-      "clean": "decisiones",
-      "start": 14.758,
-      "end": 15.403,
-      "duration": 0.645,
-      "frameStart": 885,
-      "frameEnd": 924,
+      "word": "hasta",
+      "clean": "hasta",
+      "start": 13.411,
+      "end": 13.724,
+      "duration": 0.313,
+      "frameStart": 805,
+      "frameEnd": 823,
       "confidence": 0.92
     },
     {
       "index": 37,
-      "word": "silenciosas",
-      "clean": "silenciosas",
-      "start": 15.415,
-      "end": 16.126,
-      "duration": 0.711,
-      "frameStart": 925,
-      "frameEnd": 968,
+      "word": "las",
+      "clean": "las",
+      "start": 13.736,
+      "end": 13.918,
+      "duration": 0.182,
+      "frameStart": 824,
+      "frameEnd": 835,
       "confidence": 0.92
     },
     {
       "index": 38,
-      "word": "reescribieron",
-      "clean": "reescribieron",
-      "start": 16.138,
-      "end": 16.98,
-      "duration": 0.842,
-      "frameStart": 968,
-      "frameEnd": 1019,
+      "word": "decisiones",
+      "clean": "decisiones",
+      "start": 13.93,
+      "end": 14.568,
+      "duration": 0.638,
+      "frameStart": 836,
+      "frameEnd": 874,
       "confidence": 0.92
     },
     {
       "index": 39,
-      "word": "las",
-      "clean": "las",
-      "start": 16.992,
-      "end": 17.177,
-      "duration": 0.185,
-      "frameStart": 1020,
-      "frameEnd": 1031,
+      "word": "que",
+      "clean": "que",
+      "start": 14.58,
+      "end": 14.763,
+      "duration": 0.183,
+      "frameStart": 875,
+      "frameEnd": 886,
       "confidence": 0.92
     },
     {
       "index": 40,
-      "word": "reglas",
-      "clean": "reglas",
-      "start": 17.189,
-      "end": 17.571,
-      "duration": 0.382,
-      "frameStart": 1031,
-      "frameEnd": 1054,
+      "word": "dibujan",
+      "clean": "dibujan",
+      "start": 14.775,
+      "end": 15.218,
+      "duration": 0.443,
+      "frameStart": 886,
+      "frameEnd": 913,
       "confidence": 0.92
     },
     {
       "index": 41,
-      "word": "del",
-      "clean": "del",
-      "start": 17.583,
-      "end": 17.768,
-      "duration": 0.185,
-      "frameStart": 1055,
-      "frameEnd": 1066,
+      "word": "el",
+      "clean": "el",
+      "start": 15.23,
+      "end": 15.348,
+      "duration": 0.118,
+      "frameStart": 914,
+      "frameEnd": 921,
       "confidence": 0.92
     },
     {
       "index": 42,
-      "word": "poder",
-      "clean": "poder",
-      "start": 17.78,
-      "end": 18.097,
-      "duration": 0.317,
-      "frameStart": 1067,
-      "frameEnd": 1086,
+      "word": "futuro.",
+      "clean": "futuro",
+      "start": 15.36,
+      "end": 15.738,
+      "duration": 0.378,
+      "frameStart": 922,
+      "frameEnd": 944,
       "confidence": 0.92
     },
     {
       "index": 43,
-      "word": "económico",
-      "clean": "economico",
-      "start": 18.109,
-      "end": 18.688,
-      "duration": 0.579,
-      "frameStart": 1087,
-      "frameEnd": 1121,
+      "word": "Todo",
+      "clean": "todo",
+      "start": 16.34,
+      "end": 16.627,
+      "duration": 0.287,
+      "frameStart": 980,
+      "frameEnd": 998,
       "confidence": 0.92
     },
     {
       "index": 44,
-      "word": "moderno.",
-      "clean": "moderno",
-      "start": 18.7,
-      "end": 19.148,
-      "duration": 0.448,
-      "frameStart": 1122,
-      "frameEnd": 1149,
+      "word": "conectado,",
+      "clean": "conectado",
+      "start": 16.639,
+      "end": 17.369,
+      "duration": 0.73,
+      "frameStart": 998,
+      "frameEnd": 1042,
+      "confidence": 0.92
+    },
+    {
+      "index": 45,
+      "word": "todo",
+      "clean": "todo",
+      "start": 17.381,
+      "end": 17.668,
+      "duration": 0.287,
+      "frameStart": 1043,
+      "frameEnd": 1060,
+      "confidence": 0.92
+    },
+    {
+      "index": 46,
+      "word": "en",
+      "clean": "en",
+      "start": 17.68,
+      "end": 17.817,
+      "duration": 0.137,
+      "frameStart": 1061,
+      "frameEnd": 1069,
+      "confidence": 0.92
+    },
+    {
+      "index": 47,
+      "word": "movimiento,",
+      "clean": "movimiento",
+      "start": 17.829,
+      "end": 18.635,
+      "duration": 0.806,
+      "frameStart": 1070,
+      "frameEnd": 1118,
+      "confidence": 0.92
+    },
+    {
+      "index": 48,
+      "word": "ahora.",
+      "clean": "ahora",
+      "start": 18.647,
+      "end": 19.008,
+      "duration": 0.361,
+      "frameStart": 1119,
+      "frameEnd": 1140,
       "confidence": 0.92
     }
   ],
   "keywords": {
-    "en": [
+    "cada": [
       {
         "index": 0,
-        "word": "En",
-        "start": 0.03,
-        "end": 0.155,
-        "frameStart": 2
+        "word": "Cada",
+        "start": 0.02,
+        "end": 0.324,
+        "frameStart": 1
       }
     ],
-    "menos": [
+    "dia": [
       {
         "index": 1,
-        "word": "menos",
-        "start": 0.167,
-        "end": 0.497,
-        "frameStart": 10
-      }
-    ],
-    "de": [
-      {
-        "index": 2,
-        "word": "de",
-        "start": 0.509,
-        "end": 0.634,
-        "frameStart": 31
-      },
-      {
-        "index": 25,
-        "word": "de",
-        "start": 10.464,
-        "end": 10.584,
-        "frameStart": 628
-      },
-      {
-        "index": 28,
-        "word": "de",
-        "start": 11.363,
-        "end": 11.483,
-        "frameStart": 682
-      }
-    ],
-    "10": [
-      {
-        "index": 3,
-        "word": "10",
-        "start": 0.646,
-        "end": 0.949,
-        "frameStart": 39
-      }
-    ],
-    "anos": [
-      {
-        "index": 4,
-        "word": "años,",
-        "start": 0.961,
-        "end": 1.287,
-        "frameStart": 58
+        "word": "día,",
+        "start": 0.336,
+        "end": 0.636,
+        "frameStart": 20
       }
     ],
     "el": [
       {
-        "index": 5,
+        "index": 2,
         "word": "el",
-        "start": 1.299,
-        "end": 1.424,
-        "frameStart": 78
-      }
-    ],
-    "mapa": [
-      {
-        "index": 6,
-        "word": "mapa",
-        "start": 1.436,
-        "end": 1.698,
-        "frameStart": 86
-      }
-    ],
-    "financiero": [
-      {
-        "index": 7,
-        "word": "financiero",
-        "start": 1.71,
-        "end": 2.383,
-        "frameStart": 103
-      }
-    ],
-    "global": [
-      {
-        "index": 8,
-        "word": "global",
-        "start": 2.395,
-        "end": 2.794,
-        "frameStart": 144
-      }
-    ],
-    "cambio": [
-      {
-        "index": 9,
-        "word": "cambió",
-        "start": 2.806,
-        "end": 3.205,
-        "frameStart": 168
-      }
-    ],
-    "para": [
-      {
-        "index": 10,
-        "word": "para",
-        "start": 3.217,
-        "end": 3.479,
-        "frameStart": 193
-      }
-    ],
-    "siempre": [
-      {
-        "index": 11,
-        "word": "siempre.",
-        "start": 3.491,
-        "end": 3.958,
-        "frameStart": 209
-      }
-    ],
-    "mientras": [
-      {
-        "index": 12,
-        "word": "Mientras",
-        "start": 4.61,
-        "end": 5.127,
-        "frameStart": 277
-      }
-    ],
-    "los": [
-      {
-        "index": 13,
-        "word": "los",
-        "start": 5.139,
-        "end": 5.326,
-        "frameStart": 308
-      }
-    ],
-    "mercados": [
-      {
-        "index": 14,
-        "word": "mercados",
-        "start": 5.338,
-        "end": 5.855,
-        "frameStart": 320
-      }
-    ],
-    "tradicionales": [
-      {
-        "index": 15,
-        "word": "tradicionales",
-        "start": 5.867,
-        "end": 6.715,
-        "frameStart": 352
-      }
-    ],
-    "operaban": [
-      {
-        "index": 16,
-        "word": "operaban",
-        "start": 6.727,
-        "end": 7.245,
-        "frameStart": 404
-      }
-    ],
-    "a": [
-      {
-        "index": 17,
-        "word": "a",
-        "start": 7.257,
-        "end": 7.361,
-        "frameStart": 435
+        "start": 0.648,
+        "end": 0.794,
+        "frameStart": 39
       },
       {
-        "index": 22,
-        "word": "a",
-        "start": 9.818,
-        "end": 9.922,
-        "frameStart": 589
+        "index": 41,
+        "word": "el",
+        "start": 15.23,
+        "end": 15.348,
+        "frameStart": 914
       }
     ],
-    "ciegas": [
+    "mundo": [
       {
-        "index": 18,
-        "word": "ciegas,",
-        "start": 7.373,
-        "end": 7.821,
-        "frameStart": 442
+        "index": 3,
+        "word": "mundo",
+        "start": 0.806,
+        "end": 1.189,
+        "frameStart": 48
       }
     ],
-    "algoritmos": [
+    "se": [
+      {
+        "index": 4,
+        "word": "se",
+        "start": 1.201,
+        "end": 1.347,
+        "frameStart": 72
+      }
+    ],
+    "reescribe": [
+      {
+        "index": 5,
+        "word": "reescribe.",
+        "start": 1.359,
+        "end": 2.058,
+        "frameStart": 82
+      }
+    ],
+    "lo": [
+      {
+        "index": 6,
+        "word": "Lo",
+        "start": 2.63,
+        "end": 2.753,
+        "frameStart": 158
+      }
+    ],
+    "que": [
+      {
+        "index": 7,
+        "word": "que",
+        "start": 2.765,
+        "end": 2.955,
+        "frameStart": 166
+      },
       {
         "index": 19,
-        "word": "algoritmos",
-        "start": 7.833,
-        "end": 8.482,
-        "frameStart": 470
-      }
-    ],
-    "invisibles": [
-      {
-        "index": 20,
-        "word": "invisibles",
-        "start": 8.494,
-        "end": 9.144,
-        "frameStart": 510
-      }
-    ],
-    "comenzaron": [
-      {
-        "index": 21,
-        "word": "comenzaron",
-        "start": 9.156,
-        "end": 9.806,
-        "frameStart": 549
-      }
-    ],
-    "mover": [
-      {
-        "index": 23,
-        "word": "mover",
-        "start": 9.934,
-        "end": 10.253,
-        "frameStart": 596
-      }
-    ],
-    "mas": [
-      {
-        "index": 24,
-        "word": "más",
-        "start": 10.265,
-        "end": 10.452,
-        "frameStart": 616
-      }
-    ],
-    "7": [
-      {
-        "index": 26,
-        "word": "7",
-        "start": 10.596,
-        "end": 10.822,
-        "frameStart": 636
-      }
-    ],
-    "billones": [
-      {
-        "index": 27,
-        "word": "billones",
-        "start": 10.834,
-        "end": 11.351,
-        "frameStart": 650
-      }
-    ],
-    "dolares": [
-      {
-        "index": 29,
-        "word": "dólares",
-        "start": 11.495,
-        "end": 11.946,
-        "frameStart": 690
-      }
-    ],
-    "por": [
-      {
-        "index": 30,
-        "word": "por",
-        "start": 11.958,
-        "end": 12.145,
-        "frameStart": 717
-      }
-    ],
-    "segundo": [
-      {
-        "index": 31,
-        "word": "segundo.",
-        "start": 12.157,
-        "end": 12.608,
-        "frameStart": 729
-      }
-    ],
-    "hoy": [
+        "word": "que",
+        "start": 6.398,
+        "end": 6.588,
+        "frameStart": 384
+      },
       {
         "index": 32,
-        "word": "Hoy",
-        "start": 13.34,
-        "end": 13.525,
-        "frameStart": 800
-      }
-    ],
-    "descubriras": [
+        "word": "que",
+        "start": 12.245,
+        "end": 12.428,
+        "frameStart": 735
+      },
       {
-        "index": 33,
-        "word": "descubrirás",
-        "start": 13.537,
-        "end": 14.248,
-        "frameStart": 812
+        "index": 39,
+        "word": "que",
+        "start": 14.58,
+        "end": 14.763,
+        "frameStart": 875
       }
     ],
-    "como": [
+    "ocurre": [
+      {
+        "index": 8,
+        "word": "ocurre",
+        "start": 2.967,
+        "end": 3.359,
+        "frameStart": 178
+      }
+    ],
+    "en": [
+      {
+        "index": 9,
+        "word": "en",
+        "start": 3.371,
+        "end": 3.494,
+        "frameStart": 202
+      },
+      {
+        "index": 46,
+        "word": "en",
+        "start": 17.68,
+        "end": 17.817,
+        "frameStart": 1061
+      }
+    ],
+    "la": [
+      {
+        "index": 10,
+        "word": "la",
+        "start": 3.506,
+        "end": 3.628,
+        "frameStart": 210
+      },
+      {
+        "index": 30,
+        "word": "la",
+        "start": 11.465,
+        "end": 11.583,
+        "frameStart": 688
+      },
       {
         "index": 34,
-        "word": "cómo",
-        "start": 14.26,
-        "end": 14.511,
-        "frameStart": 856
+        "word": "la",
+        "start": 12.96,
+        "end": 13.078,
+        "frameStart": 778
       }
     ],
-    "3": [
+    "actualidad": [
       {
-        "index": 35,
-        "word": "3",
-        "start": 14.523,
-        "end": 14.746,
-        "frameStart": 871
+        "index": 11,
+        "word": "actualidad",
+        "start": 3.64,
+        "end": 4.302,
+        "frameStart": 218
       }
     ],
-    "decisiones": [
+    "no": [
       {
-        "index": 36,
-        "word": "decisiones",
-        "start": 14.758,
-        "end": 15.403,
-        "frameStart": 885
+        "index": 12,
+        "word": "no",
+        "start": 4.314,
+        "end": 4.436,
+        "frameStart": 259
       }
     ],
-    "silenciosas": [
+    "son": [
       {
-        "index": 37,
-        "word": "silenciosas",
-        "start": 15.415,
-        "end": 16.126,
-        "frameStart": 925
+        "index": 13,
+        "word": "son",
+        "start": 4.448,
+        "end": 4.638,
+        "frameStart": 267
+      },
+      {
+        "index": 16,
+        "word": "son",
+        "start": 5.522,
+        "end": 5.712,
+        "frameStart": 331
       }
     ],
-    "reescribieron": [
+    "solo": [
       {
-        "index": 38,
-        "word": "reescribieron",
-        "start": 16.138,
-        "end": 16.98,
-        "frameStart": 968
+        "index": 14,
+        "word": "solo",
+        "start": 4.65,
+        "end": 4.908,
+        "frameStart": 279
+      }
+    ],
+    "noticias": [
+      {
+        "index": 15,
+        "word": "noticias:",
+        "start": 4.92,
+        "end": 5.51,
+        "frameStart": 295
       }
     ],
     "las": [
       {
-        "index": 39,
+        "index": 17,
         "word": "las",
-        "start": 16.992,
-        "end": 17.177,
-        "frameStart": 1020
+        "start": 5.724,
+        "end": 5.914,
+        "frameStart": 343
+      },
+      {
+        "index": 37,
+        "word": "las",
+        "start": 13.736,
+        "end": 13.918,
+        "frameStart": 824
       }
     ],
-    "reglas": [
+    "fuerzas": [
+      {
+        "index": 18,
+        "word": "fuerzas",
+        "start": 5.926,
+        "end": 6.386,
+        "frameStart": 356
+      }
+    ],
+    "estan": [
+      {
+        "index": 20,
+        "word": "están",
+        "start": 6.6,
+        "end": 6.924,
+        "frameStart": 396
+      }
+    ],
+    "transformando": [
+      {
+        "index": 21,
+        "word": "transformando",
+        "start": 6.936,
+        "end": 7.8,
+        "frameStart": 416
+      }
+    ],
+    "nuestra": [
+      {
+        "index": 22,
+        "word": "nuestra",
+        "start": 7.812,
+        "end": 8.271,
+        "frameStart": 469
+      }
+    ],
+    "epoca": [
+      {
+        "index": 23,
+        "word": "época",
+        "start": 8.283,
+        "end": 8.608,
+        "frameStart": 497
+      }
+    ],
+    "a": [
+      {
+        "index": 24,
+        "word": "a",
+        "start": 8.62,
+        "end": 8.727,
+        "frameStart": 517
+      }
+    ],
+    "una": [
+      {
+        "index": 25,
+        "word": "una",
+        "start": 8.739,
+        "end": 8.929,
+        "frameStart": 524
+      }
+    ],
+    "velocidad": [
+      {
+        "index": 26,
+        "word": "velocidad",
+        "start": 8.941,
+        "end": 9.535,
+        "frameStart": 536
+      }
+    ],
+    "sin": [
+      {
+        "index": 27,
+        "word": "sin",
+        "start": 9.547,
+        "end": 9.737,
+        "frameStart": 573
+      }
+    ],
+    "precedentes": [
+      {
+        "index": 28,
+        "word": "precedentes.",
+        "start": 9.749,
+        "end": 10.478,
+        "frameStart": 585
+      }
+    ],
+    "desde": [
+      {
+        "index": 29,
+        "word": "Desde",
+        "start": 11.14,
+        "end": 11.453,
+        "frameStart": 668
+      }
+    ],
+    "tecnologia": [
+      {
+        "index": 31,
+        "word": "tecnología",
+        "start": 11.595,
+        "end": 12.233,
+        "frameStart": 696
+      }
+    ],
+    "redefine": [
+      {
+        "index": 33,
+        "word": "redefine",
+        "start": 12.44,
+        "end": 12.948,
+        "frameStart": 746
+      }
+    ],
+    "vida": [
+      {
+        "index": 35,
+        "word": "vida,",
+        "start": 13.09,
+        "end": 13.399,
+        "frameStart": 785
+      }
+    ],
+    "hasta": [
+      {
+        "index": 36,
+        "word": "hasta",
+        "start": 13.411,
+        "end": 13.724,
+        "frameStart": 805
+      }
+    ],
+    "decisiones": [
+      {
+        "index": 38,
+        "word": "decisiones",
+        "start": 13.93,
+        "end": 14.568,
+        "frameStart": 836
+      }
+    ],
+    "dibujan": [
       {
         "index": 40,
-        "word": "reglas",
-        "start": 17.189,
-        "end": 17.571,
-        "frameStart": 1031
+        "word": "dibujan",
+        "start": 14.775,
+        "end": 15.218,
+        "frameStart": 886
       }
     ],
-    "del": [
-      {
-        "index": 41,
-        "word": "del",
-        "start": 17.583,
-        "end": 17.768,
-        "frameStart": 1055
-      }
-    ],
-    "poder": [
+    "futuro": [
       {
         "index": 42,
-        "word": "poder",
-        "start": 17.78,
-        "end": 18.097,
-        "frameStart": 1067
+        "word": "futuro.",
+        "start": 15.36,
+        "end": 15.738,
+        "frameStart": 922
       }
     ],
-    "economico": [
+    "todo": [
       {
         "index": 43,
-        "word": "económico",
-        "start": 18.109,
-        "end": 18.688,
-        "frameStart": 1087
+        "word": "Todo",
+        "start": 16.34,
+        "end": 16.627,
+        "frameStart": 980
+      },
+      {
+        "index": 45,
+        "word": "todo",
+        "start": 17.381,
+        "end": 17.668,
+        "frameStart": 1043
       }
     ],
-    "moderno": [
+    "conectado": [
       {
         "index": 44,
-        "word": "moderno.",
-        "start": 18.7,
-        "end": 19.148,
-        "frameStart": 1122
+        "word": "conectado,",
+        "start": 16.639,
+        "end": 17.369,
+        "frameStart": 998
+      }
+    ],
+    "movimiento": [
+      {
+        "index": 47,
+        "word": "movimiento,",
+        "start": 17.829,
+        "end": 18.635,
+        "frameStart": 1070
+      }
+    ],
+    "ahora": [
+      {
+        "index": 48,
+        "word": "ahora.",
+        "start": 18.647,
+        "end": 19.008,
+        "frameStart": 1119
       }
     ]
   }

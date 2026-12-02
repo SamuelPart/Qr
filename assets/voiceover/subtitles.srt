@@ -1,39 +1,43 @@
 1
-00:00:00,030 --> 00:00:01,287
-En menos de 10 años,
+00:00:00,020 --> 00:00:02,058
+Cada día, el mundo se reescribe.
 
 2
-00:00:01,299 --> 00:00:03,479
-el mapa financiero global cambió para
+00:00:02,630 --> 00:00:04,302
+Lo que ocurre en la actualidad
 
 3
-00:00:03,491 --> 00:00:03,958
-siempre.
+00:00:04,314 --> 00:00:05,510
+no son solo noticias:
 
 4
-00:00:04,610 --> 00:00:07,245
-Mientras los mercados tradicionales operaban
+00:00:05,522 --> 00:00:07,800
+son las fuerzas que están transformando
 
 5
-00:00:07,257 --> 00:00:09,806
-a ciegas, algoritmos invisibles comenzaron
+00:00:07,812 --> 00:00:09,737
+nuestra época a una velocidad sin
 
 6
-00:00:09,818 --> 00:00:11,351
-a mover más de 7 billones
+00:00:09,749 --> 00:00:10,478
+precedentes.
 
 7
-00:00:11,363 --> 00:00:12,608
-de dólares por segundo.
+00:00:11,140 --> 00:00:13,078
+Desde la tecnología que redefine la
 
 8
-00:00:13,340 --> 00:00:16,126
-Hoy descubrirás cómo 3 decisiones silenciosas
+00:00:13,090 --> 00:00:15,218
+vida, hasta las decisiones que dibujan
 
 9
-00:00:16,138 --> 00:00:18,688
-reescribieron las reglas del poder económico
+00:00:15,230 --> 00:00:15,738
+el futuro.
 
 10
-00:00:18,700 --> 00:00:19,148
-moderno.
+00:00:16,340 --> 00:00:18,635
+Todo conectado, todo en movimiento,
+
+11
+00:00:18,647 --> 00:00:19,008
+ahora.

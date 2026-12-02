@@ -3,8 +3,8 @@
   lang="es"
   data-resolution="landscape"
   data-composition-variables='[
-    {"id":"chapter","type":"string","label":"Capítulo","default":"CAPÍTULO 01 · ARQUITECTURA FINANCIERA GLOBAL"},
-    {"id":"headline","type":"string","label":"Titular","default":"EL MAPA INVISIBLE DEL PODER ECONÓMICO"}
+    {"id":"chapter","type":"string","label":"Capítulo","default":"ACTUALIDAD · EL MUNDO EN MOVIMIENTO"},
+    {"id":"headline","type":"string","label":"Titular","default":"LO QUE OCURRE HOY REESCRIBE EL MAPA"}
   ]'
 >
   <head>
@@ -53,12 +53,12 @@
       data-width="1920"
       data-height="1080"
     >
-      <!-- Escena modular 01 (20s · sincronizada con assets/voiceover/timestamps.json) -->
+      <!-- Escena modular 01 · ACTUALIDAD (20s · sincronizada con assets/voiceover/timestamps.json) -->
       <div
-        id="intro"
+        id="actualidad"
         class="clip"
-        data-composition-id="intro"
-        data-composition-src="src/scenes/intro.html"
+        data-composition-id="actualidad"
+        data-composition-src="src/scenes/actualidad.html"
         data-start="0"
         data-duration="20"
         data-track-index="0"
@@ -73,7 +73,7 @@
         class="clip"
         src="assets/voiceover/narration.mp3"
         data-start="0"
-        data-duration="19.51"
+        data-duration="19.19"
         data-track-index="1"
         data-volume="1"
       ></audio>
@@ -89,60 +89,78 @@
         data-volume="0.12"
         data-fade-in="0.5"
         data-fade-out="1.2"
-        data-automation='{"version":1,"lanes":[{"target":"volume","points":[{"t":0,"v":0.16},{"t":0.08,"v":0.09},{"t":3.96,"v":0.09},{"t":4.15,"v":0.18},{"t":4.52,"v":0.18},{"t":4.64,"v":0.09},{"t":12.61,"v":0.09},{"t":12.82,"v":0.18},{"t":13.25,"v":0.18},{"t":13.38,"v":0.09},{"t":19.15,"v":0.09},{"t":19.55,"v":0.16}]}]}'
+        data-automation='{"version":1,"lanes":[{"target":"volume","points":[{"t":0,"v":0.16},{"t":0.08,"v":0.09},{"t":2.4,"v":0.09},{"t":2.6,"v":0.16},{"t":2.8,"v":0.09},{"t":4.4,"v":0.09},{"t":4.6,"v":0.16},{"t":4.8,"v":0.09},{"t":10.4,"v":0.09},{"t":10.6,"v":0.16},{"t":10.8,"v":0.09},{"t":15.7,"v":0.09},{"t":15.9,"v":0.16},{"t":16.1,"v":0.09},{"t":18.6,"v":0.09},{"t":18.9,"v":0.16}]}]}'
       ></audio>
 
       <!-- Carril 3: Efectos de sonido sutiles (whoosh, pop, click) sincronizados con timestamps.json -->
       <audio
-        id="sfx-pop-10y"
+        id="sfx-pop-dia"
         class="clip"
         src="assets/music/sfx_pop.mp3"
-        data-start="0.646"
+        data-start="0.336"
         data-duration="0.14"
         data-track-index="3"
         data-volume="0.28"
       ></audio>
       <audio
-        id="sfx-whoosh-map"
+        id="sfx-whoosh-actualidad"
         class="clip"
         src="assets/music/sfx_whoosh.mp3"
-        data-start="1.436"
+        data-start="3.640"
         data-duration="0.42"
         data-track-index="3"
         data-volume="0.26"
       ></audio>
       <audio
-        id="sfx-click-algo"
+        id="sfx-click-velocidad"
         class="clip"
         src="assets/music/sfx_click.mp3"
-        data-start="7.833"
+        data-start="8.941"
         data-duration="0.07"
         data-track-index="3"
         data-volume="0.30"
       ></audio>
       <audio
-        id="sfx-pop-7b"
+        id="sfx-pop-tecnologia"
         class="clip"
         src="assets/music/sfx_pop.mp3"
-        data-start="10.596"
+        data-start="11.595"
         data-duration="0.14"
         data-track-index="3"
         data-volume="0.30"
       ></audio>
       <audio
-        id="sfx-whoosh-3dec"
+        id="sfx-whoosh-decisiones"
         class="clip"
         src="assets/music/sfx_whoosh.mp3"
-        data-start="14.523"
+        data-start="13.930"
         data-duration="0.42"
         data-track-index="3"
         data-volume="0.26"
       ></audio>
       <audio
-        id="sfx-click-power"
+        id="sfx-click-futuro"
         class="clip"
         src="assets/music/sfx_click.mp3"
-        data-start="17.78"
+        data-start="15.360"
+        data-duration="0.07"
+        data-track-index="3"
+        data-volume="0.30"
+      ></audio>
+      <audio
+        id="sfx-pop-conectado"
+        class="clip"
+        src="assets/music/sfx_pop.mp3"
+        data-start="16.639"
+        data-duration="0.14"
+        data-track-index="3"
+        data-volume="0.30"
+      ></audio>
+      <audio
+        id="sfx-click-ahora"
+        class="clip"
+        src="assets/music/sfx_click.mp3"
+        data-start="18.647"
         data-duration="0.07"
         data-track-index="3"
         data-volume="0.30"
