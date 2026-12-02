@@ -1,0 +1,69 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 24px;
+      padding: 108px 192px;
+      background: radial-gradient(circle at 50% 42%, #131b2e 0%, #07090e 72%);
+    }
+    #intro-kicker {
+      font-size: 22px;
+      font-weight: 700;
+      letter-spacing: 0.24em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+    #intro-headline {
+      font-size: 88px;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      line-height: 1.05;
+      text-align: center;
+      color: var(--ink);
+    }
+    #intro-rule {
+      width: 180px;
+      height: 4px;
+      border-radius: 2px;
+      background: var(--accent);
+    }
+  </style>
+  <div id="root" data-composition-id="intro" data-width="1920" data-height="1080">
+    <div id="intro-kicker-clip" class="clip" data-start="0.2" data-duration="5.6" data-track-index="0">
+      <p id="intro-kicker" data-var-text="kicker">PRODUCCIÓN DOCUMENTAL · 60 FPS</p>
+    </div>
+    <div id="intro-headline-clip" class="clip" data-start="0.35" data-duration="5.45" data-track-index="1">
+      <h1 id="intro-headline" data-var-text="headline">ESTUDIO HYPERFRAMES 4K</h1>
+    </div>
+    <div id="intro-rule-clip" class="clip" data-start="0.55" data-duration="5.25" data-track-index="2">
+      <div id="intro-rule"></div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo(
+      "#intro-kicker",
+      { opacity: 0, y: 18 },
+      { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" },
+      0.2
+    );
+    tl.fromTo(
+      "#intro-headline",
+      { opacity: 0, y: 32 },
+      { opacity: 1, y: 0, duration: 0.65, ease: "power4.out" },
+      0.35
+    );
+    tl.fromTo(
+      "#intro-rule",
+      { opacity: 0, scaleX: 0 },
+      { opacity: 1, scaleX: 1, duration: 0.55, ease: "expo.out" },
+      0.55
+    );
+    window.__timelines["intro"] = tl;
+  </script>
+</template>
