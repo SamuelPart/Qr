@@ -1,11 +1,4 @@
-node_modules/
-.DS_Store
-*.log
-.env
-.env.*
-!.env.example
-/tmp/
-renders/
 runtime/
 .hyperframes/
-assets/voiceover/narration_raw.mp3
+narration_raw.mp3
+*_raw.mp3
