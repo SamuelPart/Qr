@@ -1,0 +1,281 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      background: radial-gradient(circle at 50% 36%, #131c2e 0%, #080b11 74%);
+      color: var(--ink);
+    }
+    #s2-camera {
+      position: absolute;
+      inset: 0;
+      padding: 96px 176px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      will-change: transform;
+    }
+    #s2-grid-bg {
+      position: absolute;
+      inset: -80px;
+      background-image:
+        linear-gradient(rgba(148, 163, 184, 0.06) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(148, 163, 184, 0.06) 1px, transparent 1px);
+      background-size: 64px 64px;
+      pointer-events: none;
+    }
+    #s2-topbar {
+      position: relative;
+      z-index: 2;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+      padding-bottom: 18px;
+    }
+    #s2-chapter {
+      font-size: 28px;
+      font-weight: 800;
+      letter-spacing: 0.14em;
+      color: var(--cyan);
+      text-transform: uppercase;
+    }
+    #s2-badge-zonas {
+      background: var(--cyan);
+      color: #080b11;
+      font-size: 28px;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      padding: 8px 18px;
+      border-radius: 4px;
+    }
+    #s2-hero {
+      position: relative;
+      z-index: 2;
+      margin-top: 12px;
+    }
+    #s2-headline {
+      font-size: 58px;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      line-height: 1.06;
+      max-width: 1380px;
+    }
+    #s2-stage {
+      position: relative;
+      z-index: 2;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 32px;
+      margin-top: 18px;
+    }
+    .doc-card {
+      background: rgba(16, 22, 34, 0.88);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 12px;
+      padding: 28px 32px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      min-height: 420px;
+    }
+    .card-label {
+      font-size: 28px;
+      font-weight: 800;
+      letter-spacing: 0.1em;
+      color: var(--muted);
+      text-transform: uppercase;
+    }
+    #s2-zone-list {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+      margin-top: 8px;
+    }
+    .zone-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+      padding-bottom: 14px;
+    }
+    .zone-row-title {
+      font-size: 32px;
+      font-weight: 800;
+      letter-spacing: 0.02em;
+      color: var(--ink);
+    }
+    .zone-row-sub {
+      font-size: 26px;
+      font-weight: 700;
+      color: var(--muted);
+    }
+    #s2-compare {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+      margin-top: 8px;
+    }
+    .cmp-box {
+      border-radius: 12px;
+      padding: 26px 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 8px;
+    }
+    .cmp-no { background: rgba(244, 63, 94, 0.12); border-left: 5px solid var(--crimson); }
+    .cmp-yes { background: rgba(56, 189, 248, 0.12); border-left: 5px solid var(--cyan); }
+    .cmp-title { font-size: 30px; font-weight: 800; }
+    .cmp-title-no { color: var(--crimson); }
+    .cmp-title-yes { color: var(--cyan); }
+    .cmp-sub { font-size: 26px; font-weight: 700; color: var(--ink); }
+    #s2-machines {
+      position: relative;
+      z-index: 2;
+      margin-top: 18px;
+    }
+    .machine-row {
+      display: grid;
+      grid-template-columns: 120px 1fr 220px;
+      align-items: center;
+      gap: 24px;
+      background: rgba(16, 22, 34, 0.88);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 12px;
+      padding: 18px 26px;
+      margin-bottom: 14px;
+    }
+    .machine-num {
+      font-size: 34px;
+      font-weight: 900;
+      color: var(--accent);
+    }
+    .machine-name {
+      font-size: 32px;
+      font-weight: 800;
+      letter-spacing: 0.02em;
+      color: var(--ink);
+    }
+    .machine-desc {
+      font-size: 26px;
+      font-weight: 700;
+      color: var(--muted);
+      text-align: right;
+    }
+  </style>
+
+  <div id="root" data-composition-id="scene02" data-width="1920" data-height="1080">
+    <div id="s2-grid-clip" class="clip" data-start="0" data-duration="24" data-track-index="0" data-layout-allow-overflow>
+      <div id="s2-grid-bg"></div>
+    </div>
+
+    <div id="s2-camera-clip" class="clip" data-start="0" data-duration="24" data-track-index="1">
+      <div id="s2-camera">
+        <div id="s2-topbar">
+          <span id="s2-chapter">EL MUNDO DEL DINERO · 4 ZONAS</span>
+          <span id="s2-badge-zonas">COMPRENSIÓN</span>
+        </div>
+
+        <div id="s2-hero">
+          <h1 id="s2-headline">EL DINERO MUEVE MERCADOS, NO SUERTE</h1>
+        </div>
+
+        <div id="s2-stage">
+          <div id="s2-zones-card" class="doc-card">
+            <span class="card-label">LAS 4 ZONAS DEL DINERO</span>
+            <div id="s2-zone-list">
+              <div id="s2-row-poder" class="zone-row">
+                <span class="zone-row-title">PODER</span>
+                <span class="zone-row-sub">las decisiones mueven mercados</span>
+              </div>
+              <div id="s2-row-oportunidad" class="zone-row">
+                <span class="zone-row-title">OPORTUNIDAD</span>
+                <span class="zone-row-sub">mirar más allá, encontrar espacio</span>
+              </div>
+            </div>
+          </div>
+
+          <div id="s2-comp-card" class="doc-card">
+            <span class="card-label">LA DIFERENCIA REAL</span>
+            <div id="s2-compare">
+              <div id="s2-no" class="cmp-box cmp-no">
+                <span class="cmp-title cmp-title-no">NO ES SUERTE</span>
+                <span class="cmp-sub">quedar en la zona del trabajo</span>
+              </div>
+              <div id="s2-yes" class="cmp-box cmp-yes">
+                <span class="cmp-title cmp-title-yes">ES COMPRENSIÓN</span>
+                <span class="cmp-sub">entender dónde fluye</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div id="s2-machines">
+          <div id="s2-m1" class="machine-row">
+            <span class="machine-num">01</span>
+            <span class="machine-name">MERCADOS</span>
+            <span class="machine-desc">compran y venden en segundos</span>
+          </div>
+          <div id="s2-m2" class="machine-row">
+            <span class="machine-num">02</span>
+            <span class="machine-name">CRÉDITO</span>
+            <span class="machine-desc">amplía el poder adquisitivo</span>
+          </div>
+          <div id="s2-m3" class="machine-row">
+            <span class="machine-num">03</span>
+            <span class="machine-name">INFORMACIÓN</span>
+            <span class="machine-desc">ventaja de quien la lee primero</span>
+          </div>
+          <div id="s2-m4" class="machine-row">
+            <span class="machine-num">04</span>
+            <span class="machine-name">TECNOLOGÍA</span>
+            <span class="machine-desc">automatiza y escala el flujo</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const tl = gsap.timeline({ paused: true });
+
+    // Movimiento continuo 2.5D
+    tl.fromTo("#s2-grid-bg", { x: 0, y: 0, scale: 1 }, { x: -52, y: -34, scale: 1.06, duration: 24, ease: "none" }, 0);
+    tl.fromTo("#s2-camera", { scale: 0.985, y: 10 }, { scale: 1.02, y: -6, duration: 24, ease: "sine.inOut" }, 0);
+
+    // Frame 0: título ya visible
+    tl.fromTo("#s2-headline", { opacity: 1, y: 16 }, { opacity: 1, y: 0, duration: 0.6, ease: "power4.out" }, 0);
+    tl.fromTo("#s2-chapter", { opacity: 0, x: -24 }, { opacity: 1, x: 0, duration: 0.45, ease: "power3.out" }, 0.02);
+
+    // 24.95s -> "La del poder" (escena 2 local 0.95s)
+    tl.fromTo("#s2-badge-zonas", { opacity: 0, scale: 0.78 }, { opacity: 1, scale: 1, duration: 0.35, ease: "back.out(1.8)" }, 0.95);
+    tl.fromTo("#s2-zones-card", { opacity: 0, y: 32 }, { opacity: 1, y: 0, duration: 0.5, ease: "power3.out" }, 1.3);
+
+    // 26.7s -> "poder" énfasis
+    tl.fromTo("#s2-row-poder", { opacity: 0.3, x: -12 }, { opacity: 1, x: 0, duration: 0.4, ease: "power3.out" }, 2.7);
+    // 29.34s -> "oportunidad"
+    tl.fromTo("#s2-row-oportunidad", { opacity: 0.3, x: -12 }, { opacity: 1, x: 0, duration: 0.4, ease: "power3.out" }, 5.34);
+
+    // 34.01s -> "La diferencia... no es suerte"
+    tl.fromTo("#s2-comp-card", { opacity: 0, x: 36 }, { opacity: 1, x: 0, duration: 0.5, ease: "power3.out" }, 10.01);
+    tl.fromTo("#s2-no", { opacity: 0, y: 18 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 10.6);
+    tl.fromTo("#s2-yes", { opacity: 0, y: 18 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 11.1);
+
+    // 37.79s -> "El dinero no se crea. Se traslada" -> máquinas
+    tl.fromTo("#s2-m1", { opacity: 0, y: 22 }, { opacity: 1, y: 0, duration: 0.42, ease: "power3.out" }, 13.79);
+    tl.fromTo("#s2-m2", { opacity: 0, y: 22 }, { opacity: 1, y: 0, duration: 0.42, ease: "power3.out" }, 14.5);
+    tl.fromTo("#s2-m3", { opacity: 0, y: 22 }, { opacity: 1, y: 0, duration: 0.42, ease: "power3.out" }, 15.2);
+    tl.fromTo("#s2-m4", { opacity: 0, y: 22 }, { opacity: 1, y: 0, duration: 0.42, ease: "power3.out" }, 15.9);
+
+    // 44.67s -> "Quien entiende dónde fluye el capital" -> énfasis en máquinas
+    tl.fromTo("#s2-m1", { scale: 1 }, { scale: 1.04, duration: 0.4, ease: "back.out(1.6)" }, 20.67);
+    tl.fromTo("#s2-m2", { scale: 1 }, { scale: 1.04, duration: 0.4, ease: "back.out(1.6)" }, 21.0);
+    tl.fromTo("#s2-m3", { scale: 1 }, { scale: 1.04, duration: 0.4, ease: "back.out(1.6)" }, 21.3);
+    tl.fromTo("#s2-m4", { scale: 1 }, { scale: 1.04, duration: 0.4, ease: "back.out(1.6)" }, 21.6);
+
+    window.__timelines["scene02"] = tl;
+  </script>
+</template>
