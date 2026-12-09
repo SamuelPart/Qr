@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="jarvis_bg">#FF0A0F19</color>
+    <color name="jarvis_accent">#FF38BDF8</color>
+</resources>
