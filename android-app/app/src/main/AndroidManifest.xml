@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!--
+      Permisos declarados de forma limpia para Google Play Store.
+      Se pide permiso por primera vez en la acción correspondiente (runtime).
+      -->
+
+    <!-- Red: LLM Router (BYOK) + Supabase Realtime -->
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <!-- Reconocimiento de voz (micrófono) -->
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+
+    <!-- Acciones locales: llamadas y mensajes -->
+    <uses-permission android:name="android.permission.CALL_PHONE" />
+    <uses-permission android:name="android.permission.SEND_SMS" />
+
+    <!-- Búsqueda en mapas / geolocalización -->
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+
+    <!-- Alarmas -->
+    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />
+
+    <!-- Síntesis de voz: no requiere permiso, pero el micrófono sí. -->
+
+    <application
+        android:allowBackup="false"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Jarvis">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>

@@ -1,0 +1,30 @@
+# JARVIS — Windows agent
+# Python 3.11+
+
+# LLM Router (BYOK) — red HTTP a proveedores
+httpx>=0.27.0
+
+# Almacenamiento seguro de API keys
+keyring>=25.0.0
+cryptography>=42.0.0
+
+# Configuración (.env)
+python-dotenv>=1.0.0
+
+# Supabase (Auth + Realtime)
+supabase>=2.5.0
+
+# Síntesis y reconocimiento de voz
+edge-tts>=6.1.9
+
+# Acciones locales en Windows
+pyautogui>=0.9.54
+pygetwindow>=0.0.9
+psutil>=6.0.0
+
+# System Tray + GUI
+pystray>=0.19.5
+Pillow>=10.4.0
+
+# Empaquetado a .exe
+pyinstaller>=6.6.0

@@ -1,0 +1,31 @@
+# Android
+.idea/
+*.iml
+local.properties
+**/build/
+.gradle/
+captures/
+.cxx/
+
+# Gradle
+android-app/.gradle/
+
+# Python / Windows agent
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+dist/
+build/
+.env
+
+# Secretos
+*.key
+secrets.enc
+jarvis_secrets.enc
+
+# Editores / OS
+.vscode/
+.DS_Store
+Thumbs.db
