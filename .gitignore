@@ -1,8 +1,48 @@
-node_modules/
-.DS_Store
-*.log
+# JARVIS — .gitignore
+# --- Secretos / config local (NUNCA subir) ---
 .env
 .env.*
 !.env.example
-/tmp/
-renders/
+windows-agent/config.json
+windows-agent/.jarvis_secrets.enc
+android-app/local.properties
+*.keystore
+*.jks
+keystore.properties
+
+# --- Python / Windows agent ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+dist/
+build/
+*.spec.bak
+windows-agent/dist/
+windows-agent/build/
+
+# --- Android / Gradle ---
+.gradle/
+android-app/.gradle/
+android-app/app/build/
+android-app/build/
+*.apk
+*.aab
+*.ap_
+captures/
+.externalNativeBuild/
+.cxx/
+local.properties
+
+# --- IDE / SO ---
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# --- Salidas ---
+output/
+*.mp4
+*.mp3

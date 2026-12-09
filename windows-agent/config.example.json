@@ -1,0 +1,16 @@
+{
+  "supabase_url": "https://TU-PROYECTO.supabase.co",
+  "supabase_anon_key": "TU-ANON-KEY",
+  "supabase_email": "tu-correo@ejemplo.com",
+  "device_name": "Mi PC",
+  "platform": "Windows 11",
+  "tts_voice": "es-ES-AlvaroNeural",
+  "poll_interval_seconds": 3,
+  "providers": [
+    {"name": "groq", "model": "llama-3.3-70b-versatile", "enabled": true},
+    {"name": "gemini", "model": "gemini-2.0-flash", "enabled": true},
+    {"name": "openrouter", "model": "meta-llama/llama-3.3-70b-instruct:free", "enabled": true},
+    {"name": "cerebras", "model": "llama-3.3-70b", "enabled": true},
+    {"name": "mistral", "model": "mistral-small-latest", "enabled": true}
+  ]
+}
